@@ -20,5 +20,5 @@ func _on_body_entered(body: Node2D) -> void:
 		$AnimatedSprite2D.play("smashed")
 		await get_tree().create_timer(0.2).timeout
 		speed = 0
-		await get_tree().create_timer(0.75).timeout
+		await get_tree().create_timer(0.65).timeout
 		queue_free()

@@ -21,9 +21,9 @@ func _on_body_entered(body: Node2D) -> void:
 		var szene1 = load("res://Scenes/enemy3S_L.tscn")
 		var szene2 = load("res://Scenes/enemy3S_R.tscn")
 		$AnimatedSprite2D.play("smashed")
-		await get_tree().create_timer(0.2).timeout
+		await get_tree().create_timer(0.1).timeout
 		speed = 0
-		await get_tree().create_timer(0.3).timeout
+		await get_tree().create_timer(0.2).timeout
 		var instanz1 = szene1.instantiate()
 		instanz1.name = "enemy1"
 		instanz1.global_position = Vector2(global_position.x, global_position.y + 20)

@@ -6,10 +6,6 @@
 [ext_resource type="Texture2D" uid="uid://b8uls4droqbyl" path="res://Assets/Graphics/empty.png" id="3_rsguv"]
 [ext_resource type="Texture2D" uid="uid://cfia5imncloob" path="res://Assets/Graphics/enemywalk.png" id="4_86ya5"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_86ya5"]
-radius = 15.16476
-height = 33.01505
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_rsguv"]
 animations = [{
 "frames": [{
@@ -64,20 +60,22 @@ animations = [{
 "speed": 6.0
 }]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rsguv"]
+radius = 14.722926
+height = 30.338152
+
 [node name="enemy1" type="Area2D" unique_id=326283436]
 script = ExtResource("1_loxv4")
 speed = 200.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=780927048]
-position = Vector2(-7.1525574e-07, 4)
-scale = Vector2(2.0442133, 2.2414021)
-shape = SubResource("CapsuleShape2D_86ya5")
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1279501398]
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_rsguv")
-animation = &"smashed"
-frame = 8
-frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1559608853]
+position = Vector2(-7.1525574e-07, -6.9999986)
+rotation = 1.5707964
+scale = Vector2(2.0442133, 2.2414021)
+shape = SubResource("CapsuleShape2D_rsguv")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

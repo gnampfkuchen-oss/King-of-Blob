@@ -25,7 +25,7 @@ script = ExtResource("1_8gbba")
 [node name="Arena" type="StaticBody2D" parent="." unique_id=1277637875]
 
 [node name="ground" type="CollisionShape2D" parent="Arena" unique_id=302052746]
-position = Vector2(578.00006, 644.5)
+position = Vector2(578.00006, 650.5)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 
@@ -53,7 +53,6 @@ spawn_scene3 = ExtResource("5_d1ilt")
 autostart = true
 
 [node name="UI" parent="." unique_id=1071254360 instance=ExtResource("2_21xkr")]
-visible = false
 offset_left = -19.0
 offset_top = 19.0
 offset_right = -19.0

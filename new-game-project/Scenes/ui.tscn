@@ -22,6 +22,7 @@ theme_override_constants/margin_left = 45
 theme_override_constants/margin_top = 10
 
 [node name="Menu" type="Sprite2D" parent="MarginContainer" unique_id=1291502981]
+visible = false
 position = Vector2(576.00006, 320)
 scale = Vector2(5, 5)
 texture = ExtResource("3_nf4gj")

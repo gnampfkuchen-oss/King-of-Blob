@@ -53,8 +53,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3fw6m"]
-radius = 18.292122
-height = 39.26114
+radius = 13.697201
+height = 31.230452
 
 [node name="enemy2" type="Area2D" unique_id=326283436]
 script = ExtResource("1_ash1l")
@@ -64,8 +64,9 @@ scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_ejmsa")
 animation = &"smashed"
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=358300515]
-position = Vector2(1.7053026e-13, -5)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=358300515]
+position = Vector2(2.2737365e-13, -20.999998)
+rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_3fw6m")
 

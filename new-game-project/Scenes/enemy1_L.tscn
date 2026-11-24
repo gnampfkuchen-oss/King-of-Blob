@@ -7,8 +7,8 @@
 [ext_resource type="Texture2D" uid="uid://cfia5imncloob" path="res://Assets/Graphics/enemywalk.png" id="4_dw1wm"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_013or"]
-radius = 15.16476
-height = 33.01505
+radius = 14.722926
+height = 30.338152
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_fyse0"]
 animations = [{
@@ -68,7 +68,8 @@ animations = [{
 script = ExtResource("1_c6wa6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1355255707]
-position = Vector2(-7.1525574e-07, 4)
+position = Vector2(-7.1525574e-07, -6.9999986)
+rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_013or")
 
