@@ -36,6 +36,10 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ukjjc"]
+radius = 13.697201
+height = 31.230452
+
 [node name="boss" type="Area2D" unique_id=1086033053]
 script = ExtResource("1_0154r")
 
@@ -46,6 +50,12 @@ shape = SubResource("CapsuleShape2D_n725y")
 position = Vector2(14.999999, 0)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_0154r")
-animation = &"smashed"
+animation = &"walk"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1499787886]
+position = Vector2(2.2737365e-13, -20.999998)
+rotation = 1.5707964
+scale = Vector2(2.0442133, 2.2414021)
+shape = SubResource("CapsuleShape2D_ukjjc")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
