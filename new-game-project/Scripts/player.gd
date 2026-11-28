@@ -49,11 +49,7 @@ func bouncefunc(force):
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.name == "Arena":
-		$lose.play()
-		position = Vector2(550, 159.055)
-		velocity.y = 0
-		point.emit(-5 * damage)
-		gravity = 0
+		die()
 
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
@@ -73,6 +69,8 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		shake.emit(11, 0.7)
 		$Bigparticle1.emitting = true
 		$Bigparticle2.emitting = true
+	elif area.is_in_group("fire"):
+		die()
 	elif area.is_in_group("boss"):
 		point.emit(5 * damage)
 		bouncefunc(600)
@@ -107,3 +105,10 @@ func reset_tween() -> void:
 	if tween:
 		tween.kill()
 	tween = create_tween()
+
+func die():
+	$lose.play()
+	position = Vector2(550, 159.055)
+	velocity.y = 0
+	point.emit(-5 * damage)
+	gravity = 0

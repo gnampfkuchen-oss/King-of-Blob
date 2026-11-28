@@ -1,16 +1,18 @@
 [gd_scene format=3 uid="uid://155xx7s6y6ta"]
 
 [ext_resource type="Script" uid="uid://cidkyo67efp8c" path="res://Scripts/main.gd" id="1_8gbba"]
-[ext_resource type="Script" uid="uid://bwvoxbo47p66a" path="res://Scripts/spawner_l.gd" id="1_bo1nx"]
+[ext_resource type="Script" uid="uid://bwvoxbo47p66a" path="res://Scripts/spawner.gd" id="1_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://ccfhqh8b837fa" path="res://Scenes/player.tscn" id="1_jjgbg"]
 [ext_resource type="PackedScene" uid="uid://dbtxw1jpbbb5i" path="res://Scenes/ui.tscn" id="2_21xkr"]
 [ext_resource type="PackedScene" uid="uid://dtxe5r7b5w4ya" path="res://Scenes/enemy1_L.tscn" id="3_jjvhh"]
 [ext_resource type="PackedScene" uid="uid://dgiqwu80istkr" path="res://Scenes/enemy2_R.tscn" id="4_hptm8"]
 [ext_resource type="PackedScene" uid="uid://dea5lq7tslo68" path="res://Scenes/enemy3_R.tscn" id="5_d1ilt"]
 [ext_resource type="PackedScene" uid="uid://dpwnkptxjmhuh" path="res://Scenes/enemy1_R.tscn" id="5_kry3j"]
+[ext_resource type="PackedScene" uid="uid://cc581lgc0jhlg" path="res://Scenes/fire_L.tscn" id="6_jkdf5"]
 [ext_resource type="PackedScene" uid="uid://b4votsl1qhwnv" path="res://Scenes/enemy2_L.tscn" id="8_6iyac"]
 [ext_resource type="PackedScene" uid="uid://bp0gnlblxc7ox" path="res://Scenes/enemy3_L.tscn" id="9_fdnlq"]
 [ext_resource type="Script" uid="uid://bnqg3udng60m8" path="res://Scripts/camera_2d.gd" id="11_d1ilt"]
+[ext_resource type="PackedScene" uid="uid://s7lkekhhxx03" path="res://Scenes/fire_R.tscn" id="11_wsu2k"]
 [ext_resource type="Texture2D" uid="uid://bk75j7xl8dcxq" path="res://Assets/Graphics/tronesaal.png" id="12_6iyac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_23856"]
@@ -29,28 +31,8 @@ position = Vector2(578.00006, 650.5)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 
-[node name="Spawner L" type="Node2D" parent="." unique_id=1427597293]
-position = Vector2(-100, 600)
-script = ExtResource("1_bo1nx")
-spawn_scene1 = ExtResource("3_jjvhh")
-spawn_scene2 = ExtResource("8_6iyac")
-spawn_scene3 = ExtResource("9_fdnlq")
-
-[node name="Timer" type="Timer" parent="Spawner L" unique_id=955568304]
-autostart = true
-
 [node name="Player" parent="." unique_id=83968270 instance=ExtResource("1_jjgbg")]
 position = Vector2(541, 153)
-
-[node name="Spawner R" type="Node2D" parent="." unique_id=526468442]
-position = Vector2(1219, 600)
-script = ExtResource("1_bo1nx")
-spawn_scene1 = ExtResource("5_kry3j")
-spawn_scene2 = ExtResource("4_hptm8")
-spawn_scene3 = ExtResource("5_d1ilt")
-
-[node name="Timer" type="Timer" parent="Spawner R" unique_id=1694083515]
-autostart = true
 
 [node name="UI" parent="." unique_id=1071254360 instance=ExtResource("2_21xkr")]
 offset_left = -19.0
@@ -96,7 +78,29 @@ shape = SubResource("RectangleShape2D_6iyac")
 action = "left"
 visibility_mode = 1
 
-[connection signal="timeout" from="Spawner L/Timer" to="Spawner L" method="_on_timer_timeout"]
+[node name="Spawner L" type="Node2D" parent="." unique_id=1427597293]
+position = Vector2(-100, 600)
+script = ExtResource("1_bo1nx")
+spawn_scene1 = ExtResource("3_jjvhh")
+spawn_scene2 = ExtResource("8_6iyac")
+spawn_scene3 = ExtResource("9_fdnlq")
+spawn_scene4 = ExtResource("6_jkdf5")
+
+[node name="Timer" type="Timer" parent="Spawner L" unique_id=955568304]
+autostart = true
+
+[node name="Spawner R" type="Node2D" parent="." unique_id=526468442]
+position = Vector2(1219, 600)
+script = ExtResource("1_bo1nx")
+spawn_scene1 = ExtResource("5_kry3j")
+spawn_scene2 = ExtResource("4_hptm8")
+spawn_scene3 = ExtResource("5_d1ilt")
+spawn_scene4 = ExtResource("11_wsu2k")
+
+[node name="Timer" type="Timer" parent="Spawner R" unique_id=1694083515]
+autostart = true
+
 [connection signal="point" from="Player" to="." method="_on_player_point"]
 [connection signal="shake" from="Player" to="Camera2D" method="_on_player_shake"]
+[connection signal="timeout" from="Spawner L/Timer" to="Spawner L" method="_on_timer_timeout"]
 [connection signal="timeout" from="Spawner R/Timer" to="Spawner R" method="_on_timer_timeout"]
