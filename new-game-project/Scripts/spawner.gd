@@ -6,14 +6,9 @@ extends Node2D
 @export var spawn_scene4: PackedScene
 @onready var timer: Timer = $Timer
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
-	pass
+var enemy1 = 0.6
+var enemy2 = 0.75
+var enemy3 = 1.0
 	
 func start_random_timer() -> void:
 	timer.wait_time = randf_range(1, 3.0)
@@ -21,20 +16,25 @@ func start_random_timer() -> void:
 	
 func _on_timer_timeout() -> void:
 	if (not get_parent().has_node("boss")):
-		var num = randi_range(1,4)
-		var enemy = 1
-		if (num == 1):
+		spawnenemy()
+		start_random_timer()
+
+func spawnenemy():
+	var enemy = 1
+	var randperc = randf()
+	if randperc < enemy1:
+		if randf() < 0.8:
 			enemy = spawn_scene1.instantiate()
 			enemy.name = "enemy1"
-		elif (num == 2):
-			enemy = spawn_scene2.instantiate()
-			enemy.name = "enemy2"
-		elif (num == 3):
-			enemy = spawn_scene3.instantiate()
-			enemy.name = "enemy3"
-		elif (num == 4):
+		else:
 			enemy = spawn_scene4.instantiate()
 			enemy.name = "fire"
-		enemy.global_position = global_position
-		get_parent().add_child(enemy)
-		start_random_timer()
+	elif randperc < enemy2 and randperc > enemy1:
+		enemy = spawn_scene2.instantiate()
+		enemy.name = "enemy2"
+	elif randperc < enemy3 and randperc > enemy2:
+		enemy = spawn_scene3.instantiate()
+		enemy.name = "enemy3"
+	enemy.global_position = global_position
+	get_parent().add_child(enemy)
+	start_random_timer()

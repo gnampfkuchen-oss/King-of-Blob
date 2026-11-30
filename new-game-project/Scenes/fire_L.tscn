@@ -27,8 +27,8 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_013or"]
-radius = 14.276778
-height = 28.553556
+radius = 13.3844795
+height = 26.768959
 
 [node name="enemy1" type="Area2D" unique_id=326283436]
 script = ExtResource("1_67lnv")
@@ -39,7 +39,13 @@ scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_fyse0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1355255707]
-position = Vector2(-7.152557e-07, -25)
+position = Vector2(-7.152557e-07, -21.999998)
+rotation = 1.5707964
+scale = Vector2(2.0442133, 2.2414021)
+shape = SubResource("CapsuleShape2D_013or")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1403865354]
+position = Vector2(-7.152557e-07, -21.999998)
 rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_013or")
