@@ -3,6 +3,7 @@
 [ext_resource type="FontFile" uid="uid://b65vgsjbe3pqt" path="res://Assets/Thin Sans.ttf" id="1_jxero"]
 [ext_resource type="Script" uid="uid://c2yqybr8u0cd" path="res://Scripts/ui.gd" id="1_nf4gj"]
 [ext_resource type="Texture2D" uid="uid://cgtoyrtunu8kv" path="res://Assets/Graphics/menu.png" id="3_nf4gj"]
+[ext_resource type="Script" uid="uid://cxva8a7ej8si6" path="res://Scenes/menu.gd" id="3_ryf15"]
 [ext_resource type="Texture2D" uid="uid://bj61flfqpew5m" path="res://Assets/Graphics/upgradebase.png" id="4_2246s"]
 [ext_resource type="Texture2D" uid="uid://muq3djl4abbu" path="res://Assets/Graphics/enemyupgrade1.png" id="4_smcll"]
 [ext_resource type="Texture2D" uid="uid://bmncj0tysa700" path="res://Assets/Graphics/enemyupgrade2.png" id="5_ryf15"]
@@ -10,6 +11,7 @@
 
 [node name="UI" type="Control" unique_id=274697119]
 process_mode = 3
+z_index = 10
 layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_nf4gj")
@@ -25,11 +27,7 @@ theme_override_constants/margin_top = 10
 position = Vector2(576.00006, 320)
 scale = Vector2(5, 5)
 texture = ExtResource("3_nf4gj")
-
-[node name="Upgradebase" type="Sprite2D" parent="MarginContainer/Menu" unique_id=105299014]
-position = Vector2(-7.6293945e-06, 3.8146973e-06)
-scale = Vector2(0.99999994, 0.99999994)
-texture = ExtResource("4_2246s")
+script = ExtResource("3_ryf15")
 
 [node name="Enemyupgrade1" type="Sprite2D" parent="MarginContainer/Menu" unique_id=657232243]
 position = Vector2(-24.40002, 0)
@@ -46,6 +44,13 @@ position = Vector2(-66.00003, 1.9073486e-06)
 scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("6_mmixe")
 
+[node name="UpgradeBase" type="TextureButton" parent="MarginContainer/Menu" unique_id=334203149]
+offset_left = -1.6000133
+offset_top = -8.0
+offset_right = 14.399986
+offset_bottom = 8.0
+texture_normal = ExtResource("4_2246s")
+
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
 size_flags_horizontal = 0
@@ -55,3 +60,5 @@ theme_override_fonts/font = ExtResource("1_jxero")
 theme_override_font_sizes/font_size = 24
 text = "Points: 0"
 metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
