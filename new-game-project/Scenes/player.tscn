@@ -28,7 +28,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_gymyn")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"dead",
 "speed": 5.0
 }, {
@@ -147,8 +147,9 @@ scale_amount_max = 1.2
 color = Color(0.23137255, 0.09019608, 0.14509805, 1)
 
 [node name="Slimeparticle" type="Node2D" parent="." unique_id=36547790]
-position = Vector2(0, 23)
+position = Vector2(0, 31)
 rotation = 1.5707964
+metadata/_edit_group_ = true
 
 [node name="Slimeparticle1" type="CPUParticles2D" parent="Slimeparticle" unique_id=550261306]
 position = Vector2(9.019867e-07, 0)

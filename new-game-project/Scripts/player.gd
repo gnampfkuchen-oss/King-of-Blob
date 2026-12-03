@@ -7,6 +7,7 @@ var acceleration = 920.0
 var deceleration = 4000.0
 var damage = 5
 var tween: Tween
+var dead:bool = false
 
 signal point(pointss: int)
 signal shake(intensity, duration)
@@ -20,6 +21,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	if dead:
+		return
 	if Input.is_action_pressed("right") and not is_on_floor():
 		speed = move_toward(speed, 1 * max_speed, acceleration * (3 if speed < 0 else 1) * delta)
 	elif Input.is_action_pressed("left") and not is_on_floor():
@@ -33,7 +36,8 @@ func _process(delta: float) -> void:
 		$AnimatedSprite2D.play("down")
 	if velocity.y < 0:
 		$AnimatedSprite2D.play("up")
-	if velocity.y == 0:
+	if velocity.y == 0 and not dead:
+		$AnimatedSprite2D.scale = Vector2(5, 5)
 		$AnimatedSprite2D.play("default")
 	
 	velocity.x =speed
@@ -49,10 +53,11 @@ func bouncefunc(force):
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.name == "Arena":
-		die()
-
+		die("ground")
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
+	if dead:
+		return
 	squash()
 	$smash.play()
 	if area.is_in_group("enemy1"):
@@ -70,7 +75,7 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		$Bigparticle1.emitting = true
 		$Bigparticle2.emitting = true
 	elif area.is_in_group("fire"):
-		die()
+		die("fire")
 	elif area.is_in_group("boss"):
 		point.emit(5 * damage)
 		bouncefunc(600)
@@ -83,12 +88,14 @@ func clamp_to_screen() -> void:
 
 func _on_lose_finished() -> void:
 	$Countdown.play()
-	
 
 func _on_countdown_finished() -> void:
+	$CollisionShape2D.set_deferred("disabled", false)
 	gravity = 15
 
 func squash():
+	if dead:
+		return
 	reset_tween()
 	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
 	tween.tween_property($AnimatedSprite2D, "scale", Vector2(5.7,4), 0.15)
@@ -99,16 +106,39 @@ func squash():
 func squeeze():
 	reset_tween()
 	tween.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_CUBIC)
-	tween.tween_property($AnimatedSprite2D, "scale", Vector2(5,6.5), 0.25)
+	if dead:
+		tween.tween_property($AnimatedSprite2D, "scale", Vector2(5,5), 0.1)
+	else:
+		tween.tween_property($AnimatedSprite2D, "scale", Vector2(5,6.5), 0.25)
 
 func reset_tween() -> void:
 	if tween:
 		tween.kill()
 	tween = create_tween()
 
-func die():
+func die(cause):
+	if dead:
+		return
+	dead = true
+	
+	if tween:
+		tween.kill()
+		$AnimatedSprite2D.scale = Vector2(5, 5)
+	
+	$AnimatedSprite2D.play("dead")
 	$lose.play()
-	position = Vector2(550, 159.055)
+	$Slimeparticle/Slimeparticle1.emitting = true
+	$Slimeparticle/Slimeparticle2.emitting = true
+	$Slimeparticle/Slimeparticle3.emitting = true
+	
+	$CollisionShape2D.set_deferred("disabled", true)
+	
+	if cause == "fire":
+		await get_tree().create_timer(0.3).timeout
+	else:
+		await get_tree().create_timer(1).timeout
+	dead = false
 	velocity.y = 0
 	point.emit(-5 * damage)
 	gravity = 0
+	position = Vector2(550, 159.055)
