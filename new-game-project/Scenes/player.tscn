@@ -8,7 +8,6 @@
 [ext_resource type="AudioStream" uid="uid://beecanm6he4i7" path="res://Assets/Sounds/smash.mp3" id="5_fkybt"]
 [ext_resource type="AudioStream" uid="uid://dlk2uh0q8i5q" path="res://Assets/Sounds/lose.mp3" id="6_x3wgy"]
 [ext_resource type="FontFile" uid="uid://b65vgsjbe3pqt" path="res://Assets/Thin Sans.ttf" id="7_3smsa"]
-[ext_resource type="AudioStream" uid="uid://dhkfifwa5yrsa" path="res://Assets/Sounds/countdown.mp3" id="7_8erm5"]
 [ext_resource type="Texture2D" uid="uid://cuys4x1wjuowa" path="res://Assets/Graphics/particle.png" id="9_f1ek2"]
 [ext_resource type="Texture2D" uid="uid://dp0s15owvd5g4" path="res://Assets/Graphics/slimeparticle1.png" id="11_pu2lt"]
 [ext_resource type="Texture2D" uid="uid://b7kpv23t4dlhi" path="res://Assets/Graphics/slimeparticle2.png" id="12_pu2lt"]
@@ -81,23 +80,24 @@ animation = &"dead"
 [node name="smash" type="AudioStreamPlayer" parent="." unique_id=550858879]
 stream = ExtResource("5_fkybt")
 pitch_scale = 1.5
+bus = &"SFX"
 
 [node name="lose" type="AudioStreamPlayer" parent="." unique_id=1630463968]
 process_mode = 3
 stream = ExtResource("6_x3wgy")
 volume_db = 7.298
-
-[node name="Countdown" type="AudioStreamPlayer" parent="." unique_id=84333947]
-stream = ExtResource("7_8erm5")
+bus = &"SFX"
 
 [node name="hint" type="Label" parent="." unique_id=137128056]
-offset_left = -161.0
-offset_top = -89.0
-offset_right = 163.0
-offset_bottom = -49.0
+offset_left = -169.0
+offset_top = -129.0
+offset_right = 169.0
+offset_bottom = -46.0
 theme_override_constants/outline_size = 8
 theme_override_fonts/font = ExtResource("7_3smsa")
-text = "Press any Button to start."
+text = "Press \"A\", \"D\", left or right 
+to start."
+horizontal_alignment = 1
 
 [node name="Bigparticle1" type="CPUParticles2D" parent="." unique_id=572248935]
 modulate = Color(0.4509804, 0.09019608, 0.1764706, 1)
@@ -220,4 +220,3 @@ scale_amount_max = 5.0
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="finished" from="lose" to="." method="_on_lose_finished"]
-[connection signal="finished" from="Countdown" to="." method="_on_countdown_finished"]

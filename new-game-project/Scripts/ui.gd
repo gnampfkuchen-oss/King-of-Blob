@@ -1,10 +1,9 @@
 extends Control
 
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass
-
+	$MarginContainer/HBoxContainer/Music.button_pressed = not Global.music
+	$MarginContainer/HBoxContainer/Sound.button_pressed = not Global.sfx
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -13,3 +12,26 @@ func _process(_delta: float) -> void:
 			get_tree().paused = false
 		else:
 			get_tree().paused = true
+
+
+
+func _on_sound_toggled(toggled_on: bool) -> void:
+	if toggled_on:
+		AudioServer.set_bus_mute(AudioServer.get_bus_index("Master"),true)
+		Global.music = false
+		Global.sfx = false
+	else:
+		AudioServer.set_bus_mute(AudioServer.get_bus_index("Master"),false)
+		Global.sfx = true
+		Global.music = true
+	ConfigFileHandler.save_vars()
+
+
+func _on_music_toggled(toggled_on: bool) -> void:
+	if toggled_on:
+		AudioServer.set_bus_mute(AudioServer.get_bus_index("Music"),true)
+		Global.music = false
+	else:
+		AudioServer.set_bus_mute(AudioServer.get_bus_index("Music"),false)
+		Global.music = true
+	ConfigFileHandler.save_vars()

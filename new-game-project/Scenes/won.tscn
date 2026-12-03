@@ -31,10 +31,11 @@ sprite_frames = SubResource("SpriteFrames_ejmsa")
 animation = &"won"
 frame_progress = 0.64241725
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=300867352]
+[node name="Fanfare" type="AudioStreamPlayer" parent="." unique_id=300867352]
 stream = ExtResource("5_d780e")
 volume_db = 10.035
 autoplay = true
+bus = &"SFX"
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=829737502]
 

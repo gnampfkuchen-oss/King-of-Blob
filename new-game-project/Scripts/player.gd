@@ -15,7 +15,7 @@ signal shake(intensity, duration)
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	gravity = 0
-	while not Input.is_anything_pressed(): await get_tree().process_frame
+	while not Input.is_action_pressed("right") and not Input.is_action_pressed("left") : await get_tree().process_frame
 	$hint.hide()
 	gravity = 15
 

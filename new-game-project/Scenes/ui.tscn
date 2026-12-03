@@ -30,9 +30,9 @@ script = ExtResource("1_nf4gj")
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 648.0
-theme_override_constants/margin_left = 45
-theme_override_constants/margin_top = 10
-theme_override_constants/margin_right = 10
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 41
 
 [node name="Menu" type="Sprite2D" parent="MarginContainer" unique_id=1291502981]
 position = Vector2(576, 320)
@@ -108,6 +108,7 @@ layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 0
 toggle_mode = true
+action_mode = 0
 texture_normal = ExtResource("16_smy1h")
 texture_pressed = ExtResource("16_lkjmk")
 
@@ -116,7 +117,10 @@ layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 0
 toggle_mode = true
+action_mode = 0
 texture_normal = ExtResource("15_kuui0")
 texture_pressed = ExtResource("18_d42i4")
 
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
+[connection signal="toggled" from="MarginContainer/HBoxContainer/Sound" to="." method="_on_sound_toggled"]
+[connection signal="toggled" from="MarginContainer/HBoxContainer/Music" to="." method="_on_music_toggled"]
