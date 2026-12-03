@@ -8,6 +8,12 @@
 [ext_resource type="Texture2D" uid="uid://muq3djl4abbu" path="res://Assets/Graphics/enemyupgrade1.png" id="4_smcll"]
 [ext_resource type="Texture2D" uid="uid://bmncj0tysa700" path="res://Assets/Graphics/enemyupgrade2.png" id="5_ryf15"]
 [ext_resource type="Texture2D" uid="uid://d2uibdek00eff" path="res://Assets/Graphics/enemyupgrade3.png" id="6_mmixe"]
+[ext_resource type="Texture2D" uid="uid://27ww0t8edvdw" path="res://Assets/Graphics/heartupgrade.png" id="8_g0wmg"]
+[ext_resource type="Texture2D" uid="uid://di8tj7qnyq4ho" path="res://Assets/Graphics/fireupgrade.png" id="9_4vbiv"]
+[ext_resource type="Texture2D" uid="uid://cksoipjm6bq0s" path="res://Assets/Graphics/moreenemyupgrade.png" id="10_3r70p"]
+[ext_resource type="Texture2D" uid="uid://c74n5pnjs52bt" path="res://Assets/Graphics/Pointsupgrades1.png" id="11_8fs27"]
+[ext_resource type="Texture2D" uid="uid://b4ip3weqg0qkp" path="res://Assets/Graphics/Pointsupgrades2.png" id="12_whq80"]
+[ext_resource type="Texture2D" uid="uid://0h2k1uygy5wd" path="res://Assets/Graphics/Pointsupgrades3.png" id="13_kuui0"]
 
 [node name="UI" type="Control" unique_id=274697119]
 process_mode = 3
@@ -45,11 +51,35 @@ scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("6_mmixe")
 
 [node name="UpgradeBase" type="TextureButton" parent="MarginContainer/Menu" unique_id=334203149]
-offset_left = -1.6000133
+offset_left = -8.000013
 offset_top = -8.0
-offset_right = 14.399986
+offset_right = 7.9999866
 offset_bottom = 8.0
 texture_normal = ExtResource("4_2246s")
+
+[node name="Heartupgrade" type="Sprite2D" parent="MarginContainer/Menu" unique_id=884300996]
+position = Vector2(17.599985, -25.599998)
+texture = ExtResource("8_g0wmg")
+
+[node name="Fireupgrade" type="Sprite2D" parent="MarginContainer/Menu" unique_id=1307282318]
+position = Vector2(-36.80001, 35.199997)
+texture = ExtResource("9_4vbiv")
+
+[node name="Moreenemyupgrade" type="Sprite2D" parent="MarginContainer/Menu" unique_id=1297232589]
+position = Vector2(-12.600017, 24.800003)
+texture = ExtResource("10_3r70p")
+
+[node name="Pointsupgrades1" type="Sprite2D" parent="MarginContainer/Menu" unique_id=794114233]
+position = Vector2(27.19999, 1.4305115e-06)
+texture = ExtResource("11_8fs27")
+
+[node name="Pointsupgrades2" type="Sprite2D" parent="MarginContainer/Menu" unique_id=967989728]
+position = Vector2(49.59999, -9.536743e-07)
+texture = ExtResource("12_whq80")
+
+[node name="Pointsupgrades3" type="Sprite2D" parent="MarginContainer/Menu" unique_id=1824502048]
+position = Vector2(75.19998, 1.4305115e-06)
+texture = ExtResource("13_kuui0")
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
