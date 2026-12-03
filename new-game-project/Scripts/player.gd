@@ -5,7 +5,7 @@ var speed = 140.0
 var max_speed = 350.0
 var acceleration = 920.0
 var deceleration = 4000.0
-var damage = 5
+var damage = 1
 var tween: Tween
 var dead:bool = false
 
@@ -137,8 +137,7 @@ func die(cause):
 		await get_tree().create_timer(0.3).timeout
 	else:
 		await get_tree().create_timer(1).timeout
-	dead = false
-	velocity.y = 0
 	point.emit(-5 * damage)
-	gravity = 0
-	position = Vector2(550, 159.055)
+	ConfigFileHandler.save_vars()
+	ConfigFileHandler.save_upgrades()
+	get_tree().reload_current_scene()
