@@ -88,11 +88,11 @@ position = Vector2(-86.399994, -9.536743e-07)
 texture = ExtResource("13_fcexb")
 
 [node name="Speedupgrade" type="Sprite2D" parent="MarginContainer/Menu" unique_id=622492390]
-position = Vector2(-16.000002, -22.400002)
+position = Vector2(-16, -24.000002)
 texture = ExtResource("14_v4f2e")
 
 [node name="Jumpupgrade" type="Sprite2D" parent="MarginContainer/Menu" unique_id=760728362]
-position = Vector2(-46.399998, -41.6)
+position = Vector2(-41.6, -41.6)
 texture = ExtResource("15_fe2sg")
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
