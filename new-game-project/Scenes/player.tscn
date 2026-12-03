@@ -6,8 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://ctb5onwys6mhx" path="res://Assets/Graphics/blobdown.png" id="3_vgqql"]
 [ext_resource type="Texture2D" uid="uid://de7uy2eqxw0pp" path="res://Assets/Graphics/blobup.png" id="4_fkybt"]
 [ext_resource type="AudioStream" uid="uid://beecanm6he4i7" path="res://Assets/Sounds/smash.mp3" id="5_fkybt"]
-[ext_resource type="AudioStream" uid="uid://dlk2uh0q8i5q" path="res://Assets/Sounds/lose.mp3" id="6_x3wgy"]
 [ext_resource type="FontFile" uid="uid://b65vgsjbe3pqt" path="res://Assets/Thin Sans.ttf" id="7_3smsa"]
+[ext_resource type="AudioStream" uid="uid://lhcac5tu2ld2" path="res://Assets/Sounds/splash.mp3" id="7_pu2lt"]
 [ext_resource type="Texture2D" uid="uid://cuys4x1wjuowa" path="res://Assets/Graphics/particle.png" id="9_f1ek2"]
 [ext_resource type="Texture2D" uid="uid://dp0s15owvd5g4" path="res://Assets/Graphics/slimeparticle1.png" id="11_pu2lt"]
 [ext_resource type="Texture2D" uid="uid://b7kpv23t4dlhi" path="res://Assets/Graphics/slimeparticle2.png" id="12_pu2lt"]
@@ -84,8 +84,8 @@ bus = &"SFX"
 
 [node name="lose" type="AudioStreamPlayer" parent="." unique_id=1630463968]
 process_mode = 3
-stream = ExtResource("6_x3wgy")
-volume_db = 7.298
+stream = ExtResource("7_pu2lt")
+volume_db = -4.561
 bus = &"SFX"
 
 [node name="hint" type="Label" parent="." unique_id=137128056]

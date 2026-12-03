@@ -90,10 +90,6 @@ func clamp_to_screen() -> void:
 	var rect := get_viewport_rect()
 	position.x = clamp(position.x, 0.0, rect.size.x - 50)
 
-
-func _on_lose_finished() -> void:
-	$Countdown.play()
-
 func _on_countdown_finished() -> void:
 	$CollisionShape2D.set_deferred("disabled", false)
 	gravity = 15
