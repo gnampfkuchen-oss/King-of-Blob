@@ -22,7 +22,6 @@ func _process(_delta: float) -> void:
 		enemy_instance.position = Vector2(1000, 600 - 20)
 		add_child(enemy_instance)
 		spawned = true
-	print(get_tree().get_nodes_in_group("enemie2"))
 
 
 func _on_player_point(pointss) -> void:

@@ -62,7 +62,7 @@ animation = &"attak"
 frame_progress = 0.62596005
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1499787886]
-position = Vector2(2.2737365e-13, -20.999998)
+position = Vector2(1.7763566e-13, -6.9999967)
 rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_ukjjc")

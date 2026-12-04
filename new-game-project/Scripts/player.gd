@@ -85,6 +85,7 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		if area.attaking:
 			die("boss")
 		else:
+			$smash.play()
 			point.emit(5 * damage)
 			bouncefunc(600)
 		
