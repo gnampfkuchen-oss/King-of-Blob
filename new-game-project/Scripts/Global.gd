@@ -23,3 +23,18 @@ var upgrades: = {
 	"fire": false,
 	"speed": false,
 }
+
+var tooltips: = {
+	"base": "",
+	"enemy2":"Add a new enemy that runs faster.",
+	"enemy3":"Jurek ist noch nicht so weit.",
+	"boss":"Jurek ist noch nicht so weit.",
+	"points1_5":"Jurek ist noch nicht so weit.",
+	"points2":"Jurek ist noch nicht so weit.",
+	"points2_5":"Jurek ist noch nicht so weit.",
+	"heart": "Jurek ist noch nicht so weit.",
+	"more_enemys": "Jurek ist noch nicht so weit.",
+	"jump": "Jurek ist noch nicht so weit.",
+	"fire": "Jurek ist noch nicht so weit.",
+	"speed": "Jurek ist noch nicht so weit.",
+}
