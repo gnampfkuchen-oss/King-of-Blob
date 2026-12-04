@@ -194,3 +194,11 @@ func _on_coins_2_5_pressed() -> void:
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
 		points.emit()
+
+
+func _on_reset_pressed() -> void:
+	var path = "user://settings.ini"
+	if FileAccess.file_exists(path):
+		var delete = DirAccess.remove_absolute(path)
+		get_tree().reload_current_scene()
+		
