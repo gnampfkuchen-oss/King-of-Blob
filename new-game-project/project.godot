@@ -20,6 +20,7 @@ config/icon="uid://ju11wahmetii"
 Global="*uid://du61kcsc8xa3f"
 ConfigFileHandler="*uid://n7opxts6dsb3"
 Music="*uid://dhaotgi2qewjj"
+Tooltip="*uid://cchdruwfoh7kc"
 
 [display]
 
