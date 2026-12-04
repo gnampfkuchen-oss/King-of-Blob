@@ -9,7 +9,7 @@ var damage = 1
 var tween: Tween
 var dead:bool = false
 var extra_lifes = 0
-var speed_boost = 0
+var speed_boost = 1
 
 signal point(pointss: int)
 signal shake(intensity, duration)
@@ -22,17 +22,19 @@ func _ready() -> void:
 	gravity = 15
 	if Global.upgrades["heart"]:
 		extra_lifes += 1
+	if Global.upgrades["speed"]:
+		speed_boost = 1.1
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if dead:
 		return
 	if Input.is_action_pressed("right") and not is_on_floor():
-		speed = move_toward(speed, 1 * max_speed, acceleration * (3 if speed < 0 else 1) * delta)
+		speed = move_toward(speed * speed_boost, 1 * max_speed, acceleration * (3 if speed < 0 else 1) * delta)
 	elif Input.is_action_pressed("left") and not is_on_floor():
-		speed = move_toward(speed, -1 * max_speed, acceleration * (3 if speed > 0 else 1) * delta)
+		speed = move_toward(speed * speed_boost, -1 * max_speed, acceleration * (3 if speed > 0 else 1) * delta)
 	else:
-		speed = move_toward(speed, 0.0, deceleration * delta)
+		speed = move_toward(speed * speed_boost, 0.0, deceleration * delta)
 
 	if velocity.y > 225:
 		squeeze()
@@ -88,6 +90,8 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		$Bigparticle2.emitting = true
 	elif area.is_in_group("fire"):
 		die("fire")
+		$smash.play()
+		shake.emit(7.5, 0.25)
 	elif area.is_in_group("boss"):
 		if area.attaking:
 			die("boss")
@@ -130,7 +134,8 @@ func reset_tween() -> void:
 
 func die(cause):
 	if Global.upgrades["fire"] and cause == "fire":
-		pass
+		bouncefunc(600)
+		point.emit(1)
 	else:
 		if extra_lifes >= 1:
 			extra_lifes -= 1

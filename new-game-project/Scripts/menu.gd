@@ -48,50 +48,28 @@ func _ready():
 		$Jump.modulate = Color.WHITE
 		
 	if Global.upgrades["fire"]:
-		$MoreEnemy.modulate = Color.WHITE
-		
-	if Global.upgrades["speed"]:
 		$Fire.modulate = Color.WHITE
 		
-	if Global.upgrades["points1_5"]:
+	if Global.upgrades["speed"]:
 		$Speed.modulate = Color.WHITE
 		
-	if Global.upgrades["points2"]:
+	if Global.upgrades["points1_5"]:
 		$Coins1_5.modulate = Color.WHITE
 		
-	if Global.upgrades["points2_5"]:
+	if Global.upgrades["points2"]:
 		$Coins2.modulate = Color.WHITE
 	
 	if Global.upgrades["points2_5"]:
 		$Coins2_5.modulate = Color.WHITE
 	
+	if Global.upgrades["more_enemys"]:
+		$MoreEnemys.modulate = Color.WHITE
+	
+	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	if done:
-		if Global.upgrades["base"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["boss"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["enemy2"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["enemy3"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["heart"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["jump"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["fire"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["speed"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["points1_5"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["points2"]:
-			$UpgradeBase.modulate = Color.WHITE
-		if Global.upgrades["points2_5"]:
-			$UpgradeBase.modulate = Color.WHITE
-		done = false
+	
 	if visible:
 		if Input.is_action_pressed("ui_close_dialog"):
 			get_tree().reload_current_scene()
