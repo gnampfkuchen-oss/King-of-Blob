@@ -30,7 +30,7 @@ func _on_body_entered(body: Node2D) -> void:
 		$Swordon.play()
 		attaking = true
 		$AnimatedSprite2D.play("attak")
-		await get_tree().create_timer(3.7).timeout
+		await get_tree().create_timer(3.3).timeout
 		$Swordof.play()
 		attaking = false
 		$AnimatedSprite2D.play("walk")
