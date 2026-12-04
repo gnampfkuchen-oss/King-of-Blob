@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://cuys4x1wjuowa" path="res://Assets/Graphics/particle.png" id="9_f1ek2"]
 [ext_resource type="Texture2D" uid="uid://dp0s15owvd5g4" path="res://Assets/Graphics/slimeparticle1.png" id="11_pu2lt"]
 [ext_resource type="Texture2D" uid="uid://b7kpv23t4dlhi" path="res://Assets/Graphics/slimeparticle2.png" id="12_pu2lt"]
+[ext_resource type="AudioStream" uid="uid://hywp8o2w3pg7" path="res://Assets/Sounds/fire.mp3" id="13_7dp3o"]
 [ext_resource type="Texture2D" uid="uid://mt8cl08yr5ev" path="res://Assets/Graphics/slimeparticle3.png" id="13_ukyrk"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ejmsa"]
@@ -217,6 +218,12 @@ initial_velocity_min = 200.0
 initial_velocity_max = 300.0
 scale_amount_min = 5.0
 scale_amount_max = 5.0
+
+[node name="flame" type="AudioStreamPlayer" parent="." unique_id=1845717618]
+stream = ExtResource("13_7dp3o")
+volume_db = 13.0
+pitch_scale = 1.3
+bus = &"SFX"
 
 [connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

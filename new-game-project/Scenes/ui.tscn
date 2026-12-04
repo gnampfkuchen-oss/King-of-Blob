@@ -9,7 +9,6 @@
 [ext_resource type="Texture2D" uid="uid://dle5cf5b8l3n8" path="res://Assets/Graphics/connection.png" id="4_v4f2e"]
 [ext_resource type="Texture2D" uid="uid://bmncj0tysa700" path="res://Assets/Graphics/enemyupgrade2.png" id="5_ryf15"]
 [ext_resource type="Texture2D" uid="uid://d2uibdek00eff" path="res://Assets/Graphics/enemyupgrade3.png" id="6_mmixe"]
-[ext_resource type="Texture2D" uid="uid://27ww0t8edvdw" path="res://Assets/Graphics/heartupgrade.png" id="8_g0wmg"]
 [ext_resource type="Texture2D" uid="uid://di8tj7qnyq4ho" path="res://Assets/Graphics/fireupgrade.png" id="9_4vbiv"]
 [ext_resource type="Texture2D" uid="uid://cksoipjm6bq0s" path="res://Assets/Graphics/moreenemyupgrade.png" id="10_3r70p"]
 [ext_resource type="Texture2D" uid="uid://c74n5pnjs52bt" path="res://Assets/Graphics/Pointsupgrades1.png" id="11_8fs27"]
@@ -89,12 +88,6 @@ rotation = 0.6632251
 scale = Vector2(0.99999976, 0.99999976)
 texture = ExtResource("4_v4f2e")
 
-[node name="Connection8" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=1630620110]
-position = Vector2(15.799992, -13.800003)
-rotation = 2.4085543
-scale = Vector2(0.99999976, 0.99999976)
-texture = ExtResource("4_v4f2e")
-
 [node name="Connection9" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=2095557237]
 position = Vector2(16.599993, 1.9999981)
 rotation = 3.275983
@@ -126,13 +119,6 @@ offset_top = -8.0
 offset_right = -73.6
 offset_bottom = 8.0
 texture_normal = ExtResource("13_fcexb")
-
-[node name="Heart" type="TextureButton" parent="MarginContainer/Menu" unique_id=43739760]
-offset_left = 22.999985
-offset_top = -35.4
-offset_right = 38.999985
-offset_bottom = -19.400002
-texture_normal = ExtResource("8_g0wmg")
 
 [node name="Jump" type="TextureButton" parent="MarginContainer/Menu" unique_id=1718485940]
 offset_left = -49.59999
@@ -198,6 +184,10 @@ offset_bottom = 8.0
 texture_normal = ExtResource("6_mmixe")
 
 [node name="Tooltip" parent="MarginContainer/Menu" unique_id=1023508427 instance=ExtResource("22_fe2sg")]
+offset_left = -153.6
+offset_top = -82.4
+offset_right = -153.6
+offset_bottom = -82.4
 scale = Vector2(0.2, 0.2)
 
 [node name="Reset" type="TextureButton" parent="MarginContainer/Menu" unique_id=284970256]
@@ -206,6 +196,12 @@ offset_top = -59.199997
 offset_right = 7.1999965
 offset_bottom = -45.199997
 texture_normal = ExtResource("19_mplvk")
+
+[node name="Upgrade" type="AudioStreamPlayer" parent="MarginContainer/Menu" unique_id=1774774442]
+stream = ExtResource("24_85lyl")
+volume_db = 10.0
+pitch_scale = 1.2
+bus = &"SFX"
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
@@ -242,20 +238,13 @@ action_mode = 0
 texture_normal = ExtResource("15_kuui0")
 texture_pressed = ExtResource("18_d42i4")
 
-[node name="Upgradepurchase" type="AudioStreamPlayer" parent="." unique_id=1774774442]
-stream = ExtResource("24_85lyl")
-volume_db = 5.0
-pitch_scale = 1.2
-bus = &"SFX"
-
 [connection signal="points" from="MarginContainer/Menu" to="MarginContainer" method="_on_menu_points"]
+[connection signal="mouse_entered" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu/Tooltip" method="_on_upgrade_base_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu/Tooltip" method="_on_upgrade_base_mouse_exited"]
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
 [connection signal="mouse_entered" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu/Tooltip" method="_on_boss_mouse_entered"]
 [connection signal="mouse_exited" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu/Tooltip" method="_on_boss_mouse_exited"]
 [connection signal="pressed" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu" method="_on_boss_pressed"]
-[connection signal="mouse_entered" from="MarginContainer/Menu/Heart" to="MarginContainer/Menu/Tooltip" method="_on_heart_mouse_entered"]
-[connection signal="mouse_exited" from="MarginContainer/Menu/Heart" to="MarginContainer/Menu/Tooltip" method="_on_heart_mouse_exited"]
-[connection signal="pressed" from="MarginContainer/Menu/Heart" to="MarginContainer/Menu" method="_on_heart_pressed"]
 [connection signal="mouse_entered" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu/Tooltip" method="_on_jump_mouse_entered"]
 [connection signal="mouse_exited" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu/Tooltip" method="_on_jump_mouse_exited"]
 [connection signal="pressed" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu" method="_on_jump_pressed"]

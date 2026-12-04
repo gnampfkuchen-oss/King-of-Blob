@@ -116,3 +116,13 @@ func _on_fire_mouse_entered() -> void:
 
 func _on_fire_mouse_exited() -> void:
 	$".".hide()
+
+
+func _on_upgrade_base_mouse_entered() -> void:
+	$Price.text = "SLIMY!"
+	$Name.text = "You are the allROUNDer!"
+	$".".show()
+
+
+func _on_upgrade_base_mouse_exited() -> void:
+	$".".hide()

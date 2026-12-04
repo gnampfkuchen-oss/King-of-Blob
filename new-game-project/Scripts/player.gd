@@ -8,7 +8,7 @@ var deceleration = 4000.0
 var damage = 1
 var tween: Tween
 var dead:bool = false
-var extra_lifes = 0
+var extra_lifes = 1
 var speed_boost = 1
 
 signal point(pointss: int)
@@ -56,7 +56,7 @@ func _process(delta: float) -> void:
 
 func bouncefunc(force):
 	if Global.upgrades["jump"]:
-		velocity.y = -force -100
+		velocity.y = -force -50
 	else:
 		velocity.y = -force 
 
@@ -76,13 +76,13 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 		$smash.play()
 	elif area.is_in_group("enemy2"):
 		bouncefunc(randi_range(615,665))
-		point.emit(1)
+		point.emit(2)
 		shake.emit(7.5, 0.25)
 		$smash.pitch_scale = randf_range(1.5, 1.6)
 		$smash.play()
 	elif area.is_in_group("enemy3"):
 		bouncefunc(randi_range(270,320))
-		point.emit(1)
+		point.emit(3)
 		shake.emit(11, 0.7)
 		$smash.pitch_scale = randf_range(0.9, 1.1)
 		$smash.play()
@@ -133,10 +133,6 @@ func reset_tween() -> void:
 	tween = create_tween()
 
 func die(cause):
-	if Global.upgrades["fire"] and cause == "fire":
-		bouncefunc(600)
-		point.emit(1)
-	else:
 			if dead:
 				return
 			dead = true
@@ -154,7 +150,8 @@ func die(cause):
 			$CollisionShape2D.set_deferred("disabled", true)
 			
 			if cause == "fire" and extra_lifes < 1:
-				await get_tree().create_timer(0.5).timeout
+				$flame.play()
+				await get_tree().create_timer(0.7).timeout
 			elif cause == "fire" and extra_lifes >= 1:
 				extra_lifes -= 1
 			else:
