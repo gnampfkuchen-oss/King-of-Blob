@@ -79,7 +79,7 @@ shape = SubResource("RectangleShape2D_6iyac")
 action = "left"
 visibility_mode = 1
 
-[node name="Spawner L" type="Node2D" parent="." unique_id=1427597293]
+[node name="SpawnerL" type="Node2D" parent="." unique_id=1427597293]
 position = Vector2(-100, 600)
 script = ExtResource("1_bo1nx")
 spawn_scene1 = ExtResource("3_jjvhh")
@@ -87,10 +87,10 @@ spawn_scene2 = ExtResource("8_6iyac")
 spawn_scene3 = ExtResource("9_fdnlq")
 spawn_scene4 = ExtResource("6_jkdf5")
 
-[node name="Timer" type="Timer" parent="Spawner L" unique_id=955568304]
+[node name="Timer" type="Timer" parent="SpawnerL" unique_id=955568304]
 autostart = true
 
-[node name="Spawner R" type="Node2D" parent="." unique_id=526468442]
+[node name="SpawnerR" type="Node2D" parent="." unique_id=526468442]
 position = Vector2(1219, 600)
 script = ExtResource("1_bo1nx")
 spawn_scene1 = ExtResource("5_kry3j")
@@ -98,10 +98,10 @@ spawn_scene2 = ExtResource("4_hptm8")
 spawn_scene3 = ExtResource("5_d1ilt")
 spawn_scene4 = ExtResource("11_wsu2k")
 
-[node name="Timer" type="Timer" parent="Spawner R" unique_id=1694083515]
+[node name="Timer" type="Timer" parent="SpawnerR" unique_id=1694083515]
 autostart = true
 
 [connection signal="point" from="Player" to="." method="_on_player_point"]
 [connection signal="shake" from="Player" to="Camera2D" method="_on_player_shake"]
-[connection signal="timeout" from="Spawner L/Timer" to="Spawner L" method="_on_timer_timeout"]
-[connection signal="timeout" from="Spawner R/Timer" to="Spawner R" method="_on_timer_timeout"]
+[connection signal="timeout" from="SpawnerL/Timer" to="SpawnerL" method="_on_timer_timeout"]
+[connection signal="timeout" from="SpawnerR/Timer" to="SpawnerR" method="_on_timer_timeout"]

@@ -20,7 +20,7 @@ func _on_timer_timeout() -> void:
 		start_random_timer()
 
 func spawnenemy():
-	var enemy = 1
+	var enemy
 	var randperc = randf()
 	if randperc < enemy1:
 		if randf() < 0.8:
@@ -38,3 +38,57 @@ func spawnenemy():
 	enemy.global_position = global_position
 	get_parent().add_child(enemy)
 	start_random_timer()
+
+func _on_spawn_wave(number):
+	match number:
+		1:
+			wave1()
+		2:
+			wave2()
+		3:
+			wave3()
+
+func wave1():
+	var enemy
+	enemy = spawn_scene2.instantiate()
+	enemy.name = "enemy2"
+	enemy.global_position = global_position
+	get_parent().add_child.call_deferred(enemy)
+	await get_tree().create_timer(1).timeout
+	var enemy_2
+	enemy_2 = spawn_scene2.instantiate()
+	enemy_2.name = "enemy2"
+	enemy_2.global_position = global_position
+	get_parent().add_child.call_deferred(enemy_2)
+
+func wave2():
+	var enemy
+	enemy = spawn_scene3.instantiate()
+	enemy.name = "enemy3"
+	enemy.global_position = global_position
+	get_parent().add_child.call_deferred(enemy)
+	await get_tree().create_timer(3).timeout
+	var enemy_2
+	enemy_2 = spawn_scene3.instantiate()
+	enemy_2.name = "enemy3"
+	enemy_2.global_position = global_position
+	get_parent().add_child.call_deferred(enemy_2)
+
+func wave3():
+	var enemy
+	enemy = spawn_scene1.instantiate()
+	enemy.name = "enemy1"
+	enemy.global_position = global_position
+	get_parent().add_child.call_deferred(enemy)
+	await get_tree().create_timer(1.3).timeout
+	var fire
+	fire = spawn_scene4.instantiate()
+	fire.name = "fire"
+	fire.global_position = global_position
+	get_parent().add_child.call_deferred(fire)
+	await get_tree().create_timer(1.3).timeout
+	var enemy_2
+	enemy_2 = spawn_scene1.instantiate()
+	enemy_2.name = "enemy2"
+	enemy_2.global_position = global_position
+	get_parent().add_child.call_deferred(enemy_2)

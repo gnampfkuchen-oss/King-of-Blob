@@ -7,10 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://8w531bof5oga" path="res://Assets/Graphics/bosswalkattak.png" id="3_qtle2"]
 [ext_resource type="Texture2D" uid="uid://onag7ihm2624" path="res://Assets/Graphics/bosswalk.png" id="4_mh6p8"]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n725y"]
-radius = 34.0
-height = 88.0
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_0154r"]
 animations = [{
 "frames": [{
@@ -55,9 +51,6 @@ height = 31.230452
 
 [node name="boss" type="Area2D" unique_id=1086033053]
 script = ExtResource("1_0154r")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1947331167]
-shape = SubResource("CapsuleShape2D_n725y")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1039499288]
 position = Vector2(14.999999, 0)
