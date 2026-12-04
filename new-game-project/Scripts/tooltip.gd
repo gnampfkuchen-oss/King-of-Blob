@@ -81,3 +81,11 @@ func _on_coins_2_5_mouse_entered() -> void:
 
 func _on_coins_2_5_mouse_exited() -> void:
 	$".".hide()
+
+
+func _on_fire_mouse_entered() -> void:
+	$".".show()
+
+
+func _on_fire_mouse_exited() -> void:
+	$".".hide()

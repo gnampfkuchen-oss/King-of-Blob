@@ -131,7 +131,7 @@ func _on_jump_pressed() -> void:
 
 func _on_more_enemy_pressed() -> void:
 	if Global.points >= moreenemy_price:
-		$MoreEnemy.modulate = Color.WHITE
+		$MoreEnemys.modulate = Color.WHITE
 		Global.points -= moreenemy_price
 		Global.upgrades["more_enemys"] = true
 		ConfigFileHandler.save_vars()

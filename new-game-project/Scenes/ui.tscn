@@ -245,6 +245,8 @@ texture_pressed = ExtResource("18_d42i4")
 [connection signal="mouse_entered" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu/Tooltip" method="_on_jump_mouse_entered"]
 [connection signal="mouse_exited" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu/Tooltip" method="_on_jump_mouse_exited"]
 [connection signal="pressed" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu" method="_on_jump_pressed"]
+[connection signal="mouse_entered" from="MarginContainer/Menu/Fire" to="MarginContainer/Menu/Tooltip" method="_on_fire_mouse_entered"]
+[connection signal="mouse_exited" from="MarginContainer/Menu/Fire" to="MarginContainer/Menu/Tooltip" method="_on_fire_mouse_exited"]
 [connection signal="pressed" from="MarginContainer/Menu/Fire" to="MarginContainer/Menu" method="_on_fire_pressed"]
 [connection signal="mouse_entered" from="MarginContainer/Menu/Speed" to="MarginContainer/Menu/Tooltip" method="_on_speed_mouse_entered"]
 [connection signal="mouse_exited" from="MarginContainer/Menu/Speed" to="MarginContainer/Menu/Tooltip" method="_on_speed_mouse_exited"]
