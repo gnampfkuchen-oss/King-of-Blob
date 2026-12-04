@@ -61,19 +61,19 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 	squash()
 	if area.is_in_group("enemy1"):
 		bouncefunc(randi_range(520,580))
-		point.emit(1 * damage)
+		point.emit(1)
 		shake.emit(3, 0.35)
 		$smash.pitch_scale = randf_range(1.3, 1.5)
 		$smash.play()
 	elif area.is_in_group("enemy2"):
 		bouncefunc(randi_range(615,665))
-		point.emit(1 * damage)
+		point.emit(1)
 		shake.emit(7.5, 0.25)
 		$smash.pitch_scale = randf_range(1.5, 1.6)
 		$smash.play()
 	elif area.is_in_group("enemy3"):
 		bouncefunc(randi_range(270,320))
-		point.emit(1 * damage)
+		point.emit(1)
 		shake.emit(11, 0.7)
 		$smash.pitch_scale = randf_range(0.9, 1.1)
 		$smash.play()
