@@ -121,28 +121,31 @@ func reset_tween() -> void:
 	tween = create_tween()
 
 func die(cause):
-	if dead:
-		return
-	dead = true
-	
-	if tween:
-		tween.kill()
-		$AnimatedSprite2D.scale = Vector2(5, 5)
-	
-	$AnimatedSprite2D.play("dead")
-	$lose.play()
-	$Slimeparticle/Slimeparticle1.emitting = true
-	$Slimeparticle/Slimeparticle2.emitting = true
-	$Slimeparticle/Slimeparticle3.emitting = true
-	
-	$CollisionShape2D.set_deferred("disabled", true)
-	
-	if cause == "fire":
-		await get_tree().create_timer(0.5).timeout
+	if Global.upgrades["fire"] and cause == "fire":
+		pass
 	else:
-		await get_tree().create_timer(1).timeout
-	ConfigFileHandler.save_vars()
-	ConfigFileHandler.save_upgrades()
-	
-	$"/root/Main/UI/MarginContainer/Menu".show()
-	
+		if dead:
+			return
+		dead = true
+		
+		if tween:
+			tween.kill()
+			$AnimatedSprite2D.scale = Vector2(5, 5)
+		
+		$AnimatedSprite2D.play("dead")
+		$lose.play()
+		$Slimeparticle/Slimeparticle1.emitting = true
+		$Slimeparticle/Slimeparticle2.emitting = true
+		$Slimeparticle/Slimeparticle3.emitting = true
+		
+		$CollisionShape2D.set_deferred("disabled", true)
+		
+		if cause == "fire":
+			await get_tree().create_timer(0.5).timeout
+		else:
+			await get_tree().create_timer(1).timeout
+		ConfigFileHandler.save_vars()
+		ConfigFileHandler.save_upgrades()
+		
+		$"/root/Main/UI/MarginContainer/Menu".show()
+		
