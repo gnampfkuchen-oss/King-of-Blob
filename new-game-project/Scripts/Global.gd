@@ -28,7 +28,7 @@ var tooltips: = {
 	"base": "",
 	"enemy2":"Add a new enemy that runs faster.",
 	"enemy3":"Add a new enemy that splits by dieing into to smaller enemys.",
-	"boss":"Jurek ist noch nicht so weit.",
+	"boss":"You come to the boss fight.",
 	"points1_5":"Jurek ist noch nicht so weit.",
 	"points2":"Jurek ist noch nicht so weit.",
 	"points2_5":"Jurek ist noch nicht so weit.",

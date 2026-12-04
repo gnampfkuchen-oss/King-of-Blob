@@ -194,10 +194,6 @@ offset_bottom = 8.0
 texture_normal = ExtResource("6_mmixe")
 
 [node name="Tooltip" parent="MarginContainer/Menu" unique_id=1023508427 instance=ExtResource("22_fe2sg")]
-offset_left = -153.6
-offset_top = -82.200005
-offset_right = -153.6
-offset_bottom = -82.200005
 scale = Vector2(0.2, 0.2)
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
