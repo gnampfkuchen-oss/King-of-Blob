@@ -63,7 +63,7 @@ func _ready():
 		$Coins2_5.modulate = Color.WHITE
 	
 	if Global.upgrades["more_enemys"]:
-		$MoreEnemys.modulate = Color.WHITE
+		$MoreEnemy.modulate = Color.WHITE
 	
 	
 
