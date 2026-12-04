@@ -8,6 +8,7 @@ var deceleration = 4000.0
 var damage = 1
 var tween: Tween
 var dead:bool = false
+var extra_lifes = 0
 
 signal point(pointss: int)
 signal shake(intensity, duration)
@@ -18,6 +19,8 @@ func _ready() -> void:
 	while not Input.is_action_pressed("right") and not Input.is_action_pressed("left") : await get_tree().process_frame
 	$hint.hide()
 	gravity = 15
+	if Global.upgrades["heart"]:
+		extra_lifes += 1
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
@@ -49,7 +52,10 @@ func _process(delta: float) -> void:
 	
 
 func bouncefunc(force):
-	velocity.y = -force
+	if Global.upgrades["jump"]:
+		velocity.y = -force -100
+	else:
+		velocity.y = -force 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.name == "Arena":
@@ -125,28 +131,31 @@ func die(cause):
 	if Global.upgrades["fire"] and cause == "fire":
 		pass
 	else:
-		if dead:
-			return
-		dead = true
-		
-		if tween:
-			tween.kill()
-			$AnimatedSprite2D.scale = Vector2(5, 5)
-		
-		$AnimatedSprite2D.play("dead")
-		$lose.play()
-		$Slimeparticle/Slimeparticle1.emitting = true
-		$Slimeparticle/Slimeparticle2.emitting = true
-		$Slimeparticle/Slimeparticle3.emitting = true
-		
-		$CollisionShape2D.set_deferred("disabled", true)
-		
-		if cause == "fire":
-			await get_tree().create_timer(0.5).timeout
+		if extra_lifes >= 1:
+			extra_lifes -= 1
 		else:
-			await get_tree().create_timer(1).timeout
-		ConfigFileHandler.save_vars()
-		ConfigFileHandler.save_upgrades()
-		
-		$"/root/Main/UI/MarginContainer/Menu".show()
-		
+			if dead:
+				return
+			dead = true
+			
+			if tween:
+				tween.kill()
+				$AnimatedSprite2D.scale = Vector2(5, 5)
+			
+			$AnimatedSprite2D.play("dead")
+			$lose.play()
+			$Slimeparticle/Slimeparticle1.emitting = true
+			$Slimeparticle/Slimeparticle2.emitting = true
+			$Slimeparticle/Slimeparticle3.emitting = true
+			
+			$CollisionShape2D.set_deferred("disabled", true)
+			
+			if cause == "fire":
+				await get_tree().create_timer(0.5).timeout
+			else:
+				await get_tree().create_timer(1).timeout
+			ConfigFileHandler.save_vars()
+			ConfigFileHandler.save_upgrades()
+			
+			$"/root/Main/UI/MarginContainer/Menu".show()
+			
