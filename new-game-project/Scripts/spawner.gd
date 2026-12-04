@@ -9,7 +9,11 @@ extends Node2D
 var enemy1 = 0.6
 var enemy2 = 0.75
 var enemy3 = 1.0
-	
+
+func _ready() -> void:
+	if Global.upgrades["fire"] == true:
+		pass
+
 func start_random_timer() -> void:
 	if Global.upgrades["more_enemys"]:
 		timer.wait_time = randf_range(0.5, 2.0)
