@@ -28,6 +28,10 @@ func _on_player_point(pointss) -> void:
 	var multipyer = 1
 	if Global.upgrades["points1_5"]:
 		multipyer += 0.5
-	Global.points += pointss 
+	if Global.upgrades["points1_5"] and Global.upgrades["points2"]:
+		multipyer += 0.5
+	if Global.upgrades["points1_5"] and Global.upgrades["points2"] and Global.upgrades["points2_5"]:
+		multipyer += 0.5
+	Global.points += pointss * multipyer
 	ConfigFileHandler.save_vars()
 	$UI/MarginContainer/Points.text = "Points = " + str(Global.points)
