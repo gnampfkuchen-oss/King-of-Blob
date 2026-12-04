@@ -21,7 +21,11 @@ func _on_timer_timeout() -> void:
 
 func spawnenemy():
 	var enemy = 1
-	var randperc = randf()
+	var randperc = 0
+	if Global.upgrades["enemy3"]:
+		randperc = randf_range(0, 1)
+	elif Global.upgrades["enemy2"]:
+		randperc = randf_range(0, 0.75)
 	if randperc < enemy1:
 		if randf() < 0.8:
 			enemy = spawn_scene1.instantiate()
