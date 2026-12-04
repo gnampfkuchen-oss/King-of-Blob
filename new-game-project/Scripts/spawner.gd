@@ -37,12 +37,20 @@ func spawnenemy():
 		randperc.append("3")
 	randp = randperc.pick_random()
 	if randp == "1":
-		if randf() < 0.8:
-			enemy = spawn_scene1.instantiate()
-			enemy.name = "enemy1"
+		if Global.upgrades["fire"]:
+			if randf() < 0.9:
+				enemy = spawn_scene1.instantiate()
+				enemy.name = "enemy1"
+			else:
+				enemy = spawn_scene4.instantiate()
+				enemy.name = "fire"
 		else:
-			enemy = spawn_scene4.instantiate()
-			enemy.name = "fire"
+			if randf() < 0.7:
+				enemy = spawn_scene1.instantiate()
+				enemy.name = "enemy1"
+			else:
+				enemy = spawn_scene4.instantiate()
+				enemy.name = "fire"
 	elif randp == "2":
 		enemy = spawn_scene2.instantiate()
 		enemy.name = "enemy2"
