@@ -137,9 +137,6 @@ func die(cause):
 		bouncefunc(600)
 		point.emit(1)
 	else:
-		if extra_lifes >= 1:
-			extra_lifes -= 1
-		else:
 			if dead:
 				return
 			dead = true
@@ -156,8 +153,10 @@ func die(cause):
 			
 			$CollisionShape2D.set_deferred("disabled", true)
 			
-			if cause == "fire":
+			if cause == "fire" and extra_lifes < 1:
 				await get_tree().create_timer(0.5).timeout
+			elif cause == "fire" and extra_lifes >= 1:
+				extra_lifes -= 1
 			else:
 				await get_tree().create_timer(1).timeout
 			ConfigFileHandler.save_vars()

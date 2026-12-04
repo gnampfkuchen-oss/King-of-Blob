@@ -3,8 +3,6 @@ extends Node2D
 var BOSS_SCENE = preload("res://Scenes/boss.tscn")
 var spawned = false
 
-#signal attak(wave)
-
 
 
 # Called when the node enters the scene tree for the first time.
