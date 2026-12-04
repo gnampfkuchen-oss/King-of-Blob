@@ -27,25 +27,31 @@ func _on_body_entered(body: Node2D) -> void:
 	if lifes == 10:
 		wave(1)
 		await get_tree().create_timer(1.4).timeout
+		$Swordon.play()
 		attaking = true
 		$AnimatedSprite2D.play("attak")
 		await get_tree().create_timer(3.7).timeout
+		$Swordof.play()
 		attaking = false
 		$AnimatedSprite2D.play("walk")
 	if lifes == 7:
 		wave(2)
 		await get_tree().create_timer(1.6).timeout
+		$Swordon.play()
 		attaking = true
 		$AnimatedSprite2D.play("attak")
 		await get_tree().create_timer(7.5).timeout
+		$Swordof.play()
 		attaking = false
 		$AnimatedSprite2D.play("walk")
 	if lifes == 4:
 		wave(3)
 		await get_tree().create_timer(3).timeout
+		$Swordon.play()
 		attaking = true
 		$AnimatedSprite2D.play("attak")
 		await get_tree().create_timer(3.5).timeout
+		$Swordof.play()
 		attaking = false
 		$AnimatedSprite2D.play("walk")
 	if lifes <= 0:

@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://cesfpyt0kvuqo" path="res://Assets/Graphics/boss.png" id="3_n725y"]
 [ext_resource type="Texture2D" uid="uid://8w531bof5oga" path="res://Assets/Graphics/bosswalkattak.png" id="3_qtle2"]
 [ext_resource type="Texture2D" uid="uid://onag7ihm2624" path="res://Assets/Graphics/bosswalk.png" id="4_mh6p8"]
+[ext_resource type="AudioStream" uid="uid://bm7an81fsr865" path="res://Assets/Sounds/swordon.mp3" id="7_yq25j"]
+[ext_resource type="AudioStream" uid="uid://btnnfq6rb0si3" path="res://Assets/Sounds/swordof.mp3" id="8_odcco"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_0154r"]
 animations = [{
@@ -64,5 +66,14 @@ position = Vector2(2.2737365e-13, -20.999998)
 rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_ukjjc")
+
+[node name="Swordon" type="AudioStreamPlayer2D" parent="." unique_id=1747975038]
+stream = ExtResource("7_yq25j")
+volume_db = 3.0
+bus = &"SFX"
+
+[node name="Swordof" type="AudioStreamPlayer2D" parent="." unique_id=378244831]
+stream = ExtResource("8_odcco")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
