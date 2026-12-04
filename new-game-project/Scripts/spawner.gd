@@ -12,7 +12,7 @@ var enemy3 = 1.0
 	
 func start_random_timer() -> void:
 	if Global.upgrades["more_enemys"]:
-		timer.wait_time = randf_range(1, 2.0)
+		timer.wait_time = randf_range(0.5, 2.0)
 		timer.start()
 	else:
 		timer.wait_time = randf_range(1, 3.0)

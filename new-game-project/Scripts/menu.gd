@@ -1,19 +1,20 @@
 extends Sprite2D
 
-@export var base_price = 0
-@export var enemy2_price = 0
-@export var enemy3_price = 0
-@export var boss_price = 0
-@export var heart_price = 0
-@export var jump_price = 0
-@export var moreenemy_price = 0
-@export var fire_price = 0
-@export var speed_price = 0
-@export var coins1_5_price = 0
-@export var coins2_price = 0
-@export var coins2_5_price = 0
-var done = true
+signal points
 
+@export var base_price = 0
+@export var enemy2_price = 10
+@export var enemy3_price = 50
+@export var boss_price = 1000
+@export var heart_price = 300
+@export var jump_price = 100
+@export var moreenemy_price = 100
+@export var fire_price = 500
+@export var speed_price = 200
+@export var coins1_5_price = 100
+@export var coins2_price = 200
+@export var coins2_5_price = 300
+var done = true
 
 func _ready():
 	hide()
@@ -76,108 +77,120 @@ func _process(_delta: float) -> void:
 
 
 func _on_upgrade_base_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= base_price and not Global.upgrades["base"]:
 		$UpgradeBase.modulate = Color.WHITE
 		Global.points -= base_price
 		Global.upgrades["base"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_boss_pressed() -> void:
-	if Global.points >= boss_price:
+	if Global.points >= boss_price and not Global.upgrades["base"]:
 		$Boss.modulate = Color.WHITE
 		Global.points -= boss_price
 		Global.upgrades["boss"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_enemy_2_pressed() -> void:
-	if Global.points >= enemy2_price:
+	if Global.points >= enemy2_price and not Global.upgrades["enemy2"]:
 		$Enemy2.modulate = Color.WHITE
 		Global.points -= enemy2_price
 		Global.upgrades["enemy2"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_enemy_3_pressed() -> void:
-	if Global.points >= enemy3_price:
+	if Global.points >= enemy3_price and not Global.upgrades["enemy3"]:
 		$Enemy3.modulate = Color.WHITE
 		Global.points -= enemy3_price
 		Global.upgrades["enemy3"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_heart_pressed() -> void:
-	if Global.points >= heart_price:
+	if Global.points >= heart_price and not Global.upgrades["heart"]:
 		$Heart.modulate = Color.WHITE
 		Global.points -= heart_price
 		Global.upgrades["heart"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_jump_pressed() -> void:
-	if Global.points >= jump_price:
+	if Global.points >= jump_price and not Global.upgrades["jump"]:
 		$Jump.modulate = Color.WHITE
 		Global.points -= jump_price
 		Global.upgrades["jump"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_more_enemy_pressed() -> void:
-	if Global.points >= moreenemy_price:
+	if Global.points >= moreenemy_price and not Global.upgrades["more_enemys"]:
 		$MoreEnemys.modulate = Color.WHITE
 		Global.points -= moreenemy_price
 		Global.upgrades["more_enemys"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_fire_pressed() -> void:
-	if Global.points >= fire_price:
+	if Global.points >= fire_price and not Global.upgrades["fire"]:
 		$Fire.modulate = Color.WHITE
 		Global.points -= fire_price
 		Global.upgrades["fire"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_speed_pressed() -> void:
-	if Global.points >= speed_price:
+	if Global.points >= speed_price and not Global.upgrades["speed"]:
 		$Speed.modulate = Color.WHITE
 		Global.points -= speed_price
 		Global.upgrades["speed"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_coins_1_5_pressed() -> void:
-	if Global.points >= coins1_5_price:
+	if Global.points >= coins1_5_price and not Global.upgrades["points1_5"]:
 		$Coins1_5.modulate = Color.WHITE
 		Global.points -= coins1_5_price
 		Global.upgrades["points1_5"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_coins_2_pressed() -> void:
-	if Global.points >= coins2_price:
+	if Global.points >= coins2_price and not Global.upgrades["points2"]:
 		$Coins2.modulate = Color.WHITE
 		Global.points -= coins2_price
 		Global.upgrades["points2"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
 
 
 func _on_coins_2_5_pressed() -> void:
-	if Global.points >= coins2_5_price:
+	if Global.points >= coins2_5_price and not Global.upgrades["points2_5"]:
 		$Coins2_5.modulate = Color.WHITE
 		Global.points -= coins2_5_price
 		Global.upgrades["points2_5"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		points.emit()
