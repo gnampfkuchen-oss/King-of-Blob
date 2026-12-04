@@ -12,7 +12,7 @@ extends Sprite2D
 @export var coins1_5_price = 0
 @export var coins2_price = 0
 @export var coins2_5_price = 0
-
+var done = true
 func _ready():
 	hide()
 	$UpgradeBase.modulate = Color.DIM_GRAY
@@ -27,34 +27,37 @@ func _ready():
 	$Coins1_5.modulate = Color.DIM_GRAY
 	$Coins2.modulate = Color.DIM_GRAY
 	$Coins2_5.modulate = Color.DIM_GRAY
-	if Global.upgrades["base"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["boss"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["enemy2"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["enemy3"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["heart"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["jump"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["fire"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["speed"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["points1_5"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["points2"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["points2_5"]:
-		$UpgradeBase.modulate = Color.WHITE
-	if Global.upgrades["points1_5"]:
-		$UpgradeBase.modulate = Color.WHITE
+	
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
+	if done:
+		if Global.upgrades["base"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["boss"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["enemy2"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["enemy3"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["heart"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["jump"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["fire"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["speed"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["points1_5"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["points2"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["points2_5"]:
+			$UpgradeBase.modulate = Color.WHITE
+		if Global.upgrades["points3_5"]:
+			$UpgradeBase.modulate = Color.WHITE
+		done = false
 	if visible:
 		if Input.is_action_pressed("ui_close_dialog"):
 			get_tree().reload_current_scene()
