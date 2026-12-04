@@ -82,8 +82,11 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 	elif area.is_in_group("fire"):
 		die("fire")
 	elif area.is_in_group("boss"):
-		point.emit(5 * damage)
-		bouncefunc(600)
+		if area.attaking:
+			die("boss")
+		else:
+			point.emit(5 * damage)
+			bouncefunc(600)
 		
 
 func clamp_to_screen() -> void:

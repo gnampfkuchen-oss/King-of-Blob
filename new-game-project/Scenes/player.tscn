@@ -85,7 +85,8 @@ bus = &"SFX"
 [node name="lose" type="AudioStreamPlayer" parent="." unique_id=1630463968]
 process_mode = 3
 stream = ExtResource("7_pu2lt")
-volume_db = -4.561
+volume_db = -2.0
+pitch_scale = 0.95
 bus = &"SFX"
 
 [node name="hint" type="Label" parent="." unique_id=137128056]
