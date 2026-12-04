@@ -39,6 +39,7 @@ func _on_upgrade_base_pressed() -> void:
 	if Global.points >= base_price:
 		$UpgradeBase.modulate = Color.WHITE
 		Global.points -= base_price
+		Global.upgrades["base"]
 
 
 func _on_boss_pressed() -> void:
