@@ -21,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://cjm8ujetjhu2y" path="res://Assets/Graphics/sound_off.png" id="16_lkjmk"]
 [ext_resource type="Texture2D" uid="uid://ftmoj6ic2pxw" path="res://Assets/Graphics/sound_on.png" id="16_smy1h"]
 [ext_resource type="Texture2D" uid="uid://bd0xvp3tvww6u" path="res://Assets/Graphics/Music_off.png" id="18_d42i4"]
+[ext_resource type="PackedScene" uid="uid://cchdruwfoh7kc" path="res://Scenes/tooltip.tscn" id="22_fe2sg"]
 
 [node name="UI" type="Control" unique_id=274697119]
 process_mode = 3
@@ -178,7 +179,7 @@ offset_right = -19.200012
 offset_bottom = 8.0
 texture_normal = ExtResource("5_ryf15")
 
-[node name="MoreEnemy" type="TextureButton" parent="MarginContainer/Menu" unique_id=80413164]
+[node name="MoreEnemys" type="TextureButton" parent="MarginContainer/Menu" unique_id=80413164]
 offset_left = -8.000015
 offset_top = 16.0
 offset_right = 7.9999847
@@ -191,6 +192,10 @@ offset_top = -8.0
 offset_right = -46.4
 offset_bottom = 8.0
 texture_normal = ExtResource("6_mmixe")
+
+[node name="Tooltip" parent="MarginContainer/Menu" unique_id=1023508427 instance=ExtResource("22_fe2sg")]
+position = Vector2(16, 1.0000038)
+scale = Vector2(1, 1)
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
@@ -237,7 +242,7 @@ texture_pressed = ExtResource("18_d42i4")
 [connection signal="pressed" from="MarginContainer/Menu/Coins2" to="MarginContainer/Menu" method="_on_coins_2_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Coins2_5" to="MarginContainer/Menu" method="_on_coins_2_5_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Enemy2" to="MarginContainer/Menu" method="_on_enemy_2_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/MoreEnemy" to="MarginContainer/Menu" method="_on_more_enemy_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/MoreEnemys" to="MarginContainer/Menu" method="_on_more_enemy_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Enemy3" to="MarginContainer/Menu" method="_on_enemy_3_pressed"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Sound" to="." method="_on_sound_toggled"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Music" to="." method="_on_music_toggled"]

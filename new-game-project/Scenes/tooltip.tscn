@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cchdruwfoh7kc"]
+
+[ext_resource type="Texture2D" uid="uid://d3aejbpwpenuu" path="res://Assets/Graphics/Tooltip.png" id="1_gwequ"]
+
+[node name="Tooltip" type="Sprite2D" unique_id=1023508427]
+position = Vector2(87.99999, 40)
+scale = Vector2(5, 5)
+texture = ExtResource("1_gwequ")
+
+[node name="Name" type="Label" parent="." unique_id=1553740633]
+offset_left = -16.399998
+offset_top = -4.4
+offset_right = 16.399998
+offset_bottom = 6.9999995
+theme_override_font_sizes/font_size = 2
+text = "Name"
+autowrap_mode = 1
+
+[node name="Price" type="Label" parent="." unique_id=818529997]
+offset_left = -15.399999
+offset_top = -7.3999996
+offset_right = -1.3999987
+offset_bottom = -2.3999996
+theme_override_font_sizes/font_size = 2
+text = "Name"

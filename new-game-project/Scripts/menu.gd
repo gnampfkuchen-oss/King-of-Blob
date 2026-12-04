@@ -23,7 +23,7 @@ func _ready():
 	$Enemy3.modulate = Color.DIM_GRAY
 	$Heart.modulate = Color.DIM_GRAY
 	$Jump.modulate = Color.DIM_GRAY
-	$MoreEnemy.modulate = Color.DIM_GRAY
+	$MoreEnemys.modulate = Color.DIM_GRAY
 	$Fire.modulate = Color.DIM_GRAY
 	$Speed.modulate = Color.DIM_GRAY
 	$Coins1_5.modulate = Color.DIM_GRAY
