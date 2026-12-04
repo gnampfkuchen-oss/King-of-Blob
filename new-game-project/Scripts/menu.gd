@@ -1,9 +1,17 @@
 extends Sprite2D
 
-var base_enabled = preload("res://Assets/Graphics/upgradebase.png")
 @export var base_price = 0
-var enemy2_enabled = preload("res://Assets/Graphics/upgradebase.png")
 @export var enemy2_price = 0
+@export var enemy3_price = 0
+@export var boss_price = 0
+@export var heart_price = 0
+@export var jump_price = 0
+@export var moreenemy_price = 0
+@export var fire_price = 0
+@export var speed_price = 0
+@export var coins1_5_price = 0
+@export var coins2_price = 0
+@export var coins2_5_price = 0
 
 func _ready():
 	hide()
@@ -34,66 +42,66 @@ func _on_upgrade_base_pressed() -> void:
 
 
 func _on_boss_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= boss_price:
 		$Boss.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= boss_price
 
 
 func _on_enemy_2_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= enemy2_price:
 		$Enemy2.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= enemy2_price
 
 
 func _on_enemy_3_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= enemy3_price:
 		$Enemy3.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= enemy3_price
 
 
 func _on_heart_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= heart_price:
 		$Heart.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= heart_price
 
 
 func _on_jump_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= jump_price:
 		$Jump.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= jump_price
 
 
 func _on_more_enemy_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= moreenemy_price:
 		$MoreEnemy.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= moreenemy_price
 
 
 func _on_fire_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= fire_price:
 		$Fire.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= fire_price
 
 
 func _on_speed_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= speed_price:
 		$Speed.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= speed_price
 
 
 func _on_coins_1_5_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= coins1_5_price:
 		$Coins1_5.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= coins1_5_price
 
 
 func _on_coins_2_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= coins2_price:
 		$Coins2.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= coins2_price
 
 
 func _on_coins_2_5_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= coins2_5_price:
 		$Coins2_5.modulate = Color.WHITE
-		Global.points -= base_price
+		Global.points -= coins2_5_price
