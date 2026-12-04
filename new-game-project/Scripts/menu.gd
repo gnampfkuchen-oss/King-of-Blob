@@ -15,18 +15,18 @@ extends Sprite2D
 
 func _ready():
 	hide()
-	$UpgradeBase.modulate = Color.DARK_GRAY
-	$Boss.modulate = Color.DARK_GRAY
-	$Enemy2.modulate = Color.DARK_GRAY
-	$Enemy3.modulate = Color.DARK_GRAY
-	$Heart.modulate = Color.DARK_GRAY
-	$Jump.modulate = Color.DARK_GRAY
-	$MoreEnemy.modulate = Color.DARK_GRAY
-	$Fire.modulate = Color.DARK_GRAY
-	$Speed.modulate = Color.DARK_GRAY
-	$Coins1_5.modulate = Color.DARK_GRAY
-	$Coins2.modulate = Color.DARK_GRAY
-	$Coins2_5.modulate = Color.DARK_GRAY
+	$UpgradeBase.modulate = Color.DIM_GRAY
+	$Boss.modulate = Color.DIM_GRAY
+	$Enemy2.modulate = Color.DIM_GRAY
+	$Enemy3.modulate = Color.DIM_GRAY
+	$Heart.modulate = Color.DIM_GRAY
+	$Jump.modulate = Color.DIM_GRAY
+	$MoreEnemy.modulate = Color.DIM_GRAY
+	$Fire.modulate = Color.DIM_GRAY
+	$Speed.modulate = Color.DIM_GRAY
+	$Coins1_5.modulate = Color.DIM_GRAY
+	$Coins2.modulate = Color.DIM_GRAY
+	$Coins2_5.modulate = Color.DIM_GRAY
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
