@@ -71,7 +71,7 @@ func wave1():
 	enemy_2.global_position = global_position
 	get_parent().add_child.call_deferred(enemy_2)
 
-func wave2():
+func wave3():
 	var enemy
 	enemy = spawn_scene3.instantiate()
 	enemy.name = "enemy3"
@@ -84,18 +84,12 @@ func wave2():
 	enemy_2.global_position = global_position
 	get_parent().add_child.call_deferred(enemy_2)
 
-func wave3():
+func wave2():
 	var enemy
 	enemy = spawn_scene1.instantiate()
 	enemy.name = "enemy1"
 	enemy.global_position = global_position
 	get_parent().add_child.call_deferred(enemy)
-	await get_tree().create_timer(1.3).timeout
-	var fire
-	fire = spawn_scene4.instantiate()
-	fire.name = "fire"
-	fire.global_position = global_position
-	get_parent().add_child.call_deferred(fire)
 	await get_tree().create_timer(1.3).timeout
 	var enemy_2
 	enemy_2 = spawn_scene1.instantiate()

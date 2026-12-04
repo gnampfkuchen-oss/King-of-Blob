@@ -57,7 +57,7 @@ texture = ExtResource("12_6iyac")
 [node name="ceiling" type="StaticBody2D" parent="." unique_id=58544476]
 
 [node name="Area2D" type="CollisionShape2D" parent="ceiling" unique_id=1956731944]
-position = Vector2(554, -13.000061)
+position = Vector2(557.00006, -5.000061)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 

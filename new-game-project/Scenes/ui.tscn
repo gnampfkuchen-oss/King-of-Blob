@@ -23,6 +23,7 @@
 [ext_resource type="Texture2D" uid="uid://ftmoj6ic2pxw" path="res://Assets/Graphics/sound_on.png" id="16_smy1h"]
 [ext_resource type="Texture2D" uid="uid://bd0xvp3tvww6u" path="res://Assets/Graphics/Music_off.png" id="18_d42i4"]
 [ext_resource type="PackedScene" uid="uid://cchdruwfoh7kc" path="res://Scenes/tooltip.tscn" id="22_fe2sg"]
+[ext_resource type="AudioStream" uid="uid://q0038aqv2a6v" path="res://Assets/Sounds/purchase.wav" id="24_85lyl"]
 
 [node name="UI" type="Control" unique_id=274697119]
 process_mode = 3
@@ -197,7 +198,6 @@ texture_normal = ExtResource("6_mmixe")
 
 [node name="Tooltip" parent="MarginContainer/Menu" unique_id=1023508427 instance=ExtResource("22_fe2sg")]
 scale = Vector2(0.2, 0.2)
-script = null
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
@@ -233,6 +233,12 @@ toggle_mode = true
 action_mode = 0
 texture_normal = ExtResource("15_kuui0")
 texture_pressed = ExtResource("18_d42i4")
+
+[node name="Upgradepurchase" type="AudioStreamPlayer" parent="." unique_id=1774774442]
+stream = ExtResource("24_85lyl")
+volume_db = 5.0
+pitch_scale = 1.2
+bus = &"SFX"
 
 [connection signal="points" from="MarginContainer/Menu" to="MarginContainer" method="_on_menu_points"]
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
