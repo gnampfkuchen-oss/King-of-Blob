@@ -1,8 +1,8 @@
 extends Node
 
 var tooltips: = {
-	"base": "Jurek ist noch nicht so weit.",
-	"enemy2":"Jurek ist noch nicht so weit.",
+	"base": "",
+	"enemy2":"Füge ",
 	"enemy3":"Jurek ist noch nicht so weit.",
 	"boss":"Jurek ist noch nicht so weit.",
 	"points1_5":"Jurek ist noch nicht so weit.",
