@@ -201,10 +201,10 @@ texture_normal = ExtResource("6_mmixe")
 scale = Vector2(0.2, 0.2)
 
 [node name="Reset" type="TextureButton" parent="MarginContainer/Menu" unique_id=284970256]
-offset_left = -8.200004
-offset_top = -58.6
-offset_right = 5.7999964
-offset_bottom = -44.6
+offset_left = -6.8000035
+offset_top = -59.199997
+offset_right = 7.1999965
+offset_bottom = -45.199997
 texture_normal = ExtResource("19_mplvk")
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
