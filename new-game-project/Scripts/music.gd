@@ -6,6 +6,7 @@ var tween: Tween
 
 func stop():
 	$Background.stop()
+	$Bossmusic.stop()
 
 func _on_background_finished() -> void:
 	$Background.play()
