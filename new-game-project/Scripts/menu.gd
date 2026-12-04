@@ -1,11 +1,24 @@
 extends Sprite2D
 
-var base_disabled = preload("res://Assets/Graphics/upgradebase.png")
 var base_enabled = preload("res://Assets/Graphics/upgradebase.png")
 @export var base_price = 0
+var enemy2_enabled = preload("res://Assets/Graphics/upgradebase.png")
+@export var enemy2_price = 0
 
 func _ready():
 	hide()
+	$UpgradeBase.modulate = Color.DARK_GRAY
+	$Boss.modulate = Color.DARK_GRAY
+	$Enemy2.modulate = Color.DARK_GRAY
+	$Enemy3.modulate = Color.DARK_GRAY
+	$Heart.modulate = Color.DARK_GRAY
+	$Jump.modulate = Color.DARK_GRAY
+	$MoreEnemy.modulate = Color.DARK_GRAY
+	$Fire.modulate = Color.DARK_GRAY
+	$Speed.modulate = Color.DARK_GRAY
+	$Coins1_5.modulate = Color.DARK_GRAY
+	$Coins2.modulate = Color.DARK_GRAY
+	$Coins2_5.modulate = Color.DARK_GRAY
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -16,71 +29,71 @@ func _process(_delta: float) -> void:
 
 func _on_upgrade_base_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$UpgradeBase.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_boss_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Boss.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_enemy_2_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Enemy2.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_enemy_3_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Enemy3.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_heart_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Heart.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_jump_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Jump.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_more_enemy_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$MoreEnemy.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_fire_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Fire.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_speed_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Speed.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_coins_1_5_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Coins1_5.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_coins_2_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Coins2.modulate = Color.WHITE
 		Global.points -= base_price
 
 
 func _on_coins_2_5_pressed() -> void:
 	if Global.points >= base_price:
-		$UpgradeBase.texture_normal = base_enabled
+		$Coins2_5.modulate = Color.WHITE
 		Global.points -= base_price
