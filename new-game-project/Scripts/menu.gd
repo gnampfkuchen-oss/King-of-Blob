@@ -1,19 +1,18 @@
 extends Sprite2D
 
 @export var base_price = 0
-@export var enemy2_price = 0
-@export var enemy3_price = 0
-@export var boss_price = 0
-@export var heart_price = 0
-@export var jump_price = 0
-@export var moreenemy_price = 0
-@export var fire_price = 0
-@export var speed_price = 0
-@export var coins1_5_price = 0
-@export var coins2_price = 0
-@export var coins2_5_price = 0
+@export var enemy2_price = 10
+@export var enemy3_price = 50
+@export var boss_price = 1000
+@export var heart_price = 300
+@export var jump_price = 100
+@export var moreenemy_price = 100
+@export var fire_price = 500
+@export var speed_price = 200
+@export var coins1_5_price = 100
+@export var coins2_price = 200
+@export var coins2_5_price = 300
 var done = true
-
 
 func _ready():
 	hide()
@@ -82,6 +81,7 @@ func _on_upgrade_base_pressed() -> void:
 		Global.upgrades["base"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_boss_pressed() -> void:
@@ -91,6 +91,7 @@ func _on_boss_pressed() -> void:
 		Global.upgrades["boss"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_enemy_2_pressed() -> void:
@@ -100,6 +101,7 @@ func _on_enemy_2_pressed() -> void:
 		Global.upgrades["enemy2"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_enemy_3_pressed() -> void:
@@ -109,6 +111,7 @@ func _on_enemy_3_pressed() -> void:
 		Global.upgrades["enemy3"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_heart_pressed() -> void:
@@ -118,6 +121,7 @@ func _on_heart_pressed() -> void:
 		Global.upgrades["heart"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_jump_pressed() -> void:
@@ -127,6 +131,7 @@ func _on_jump_pressed() -> void:
 		Global.upgrades["jump"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_more_enemy_pressed() -> void:
@@ -136,6 +141,7 @@ func _on_more_enemy_pressed() -> void:
 		Global.upgrades["more_enemys"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_fire_pressed() -> void:
@@ -145,6 +151,7 @@ func _on_fire_pressed() -> void:
 		Global.upgrades["fire"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_speed_pressed() -> void:
@@ -154,6 +161,7 @@ func _on_speed_pressed() -> void:
 		Global.upgrades["speed"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_coins_1_5_pressed() -> void:
@@ -163,6 +171,7 @@ func _on_coins_1_5_pressed() -> void:
 		Global.upgrades["points1_5"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_coins_2_pressed() -> void:
@@ -172,6 +181,7 @@ func _on_coins_2_pressed() -> void:
 		Global.upgrades["points2"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)
 
 
 func _on_coins_2_5_pressed() -> void:
@@ -181,3 +191,4 @@ func _on_coins_2_5_pressed() -> void:
 		Global.upgrades["points2_5"] = true
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
+		$/root/UI/MarginContainer/Points.text = "Points = " + str(Global.points)

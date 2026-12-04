@@ -23,13 +23,13 @@ func _process(_delta: float) -> void:
 
 
 func _on_player_point(pointss) -> void:
-	var multipyer = 1
+	var multiplyer = 1
 	if Global.upgrades["points1_5"]:
-		multipyer += 0.5
+		multiplyer += 0.5
 	if Global.upgrades["points1_5"] and Global.upgrades["points2"]:
-		multipyer += 0.5
+		multiplyer += 0.5
 	if Global.upgrades["points1_5"] and Global.upgrades["points2"] and Global.upgrades["points2_5"]:
-		multipyer += 0.5
-	Global.points += pointss * multipyer
+		multiplyer += 0.5
+	Global.points += pointss * multiplyer
 	ConfigFileHandler.save_vars()
 	$UI/MarginContainer/Points.text = "Points = " + str(Global.points)
