@@ -199,6 +199,8 @@ func _on_coins_2_5_pressed() -> void:
 func _on_reset_pressed() -> void:
 	var path = "user://settings.ini"
 	if FileAccess.file_exists(path):
-		var delete = DirAccess.remove_absolute(path)
+		var _delete = DirAccess.remove_absolute(path)
+		Global.reset()
 		get_tree().reload_current_scene()
+		
 		
