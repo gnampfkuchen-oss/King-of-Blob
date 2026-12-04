@@ -7,7 +7,6 @@
 [ext_resource type="Texture2D" uid="uid://bj61flfqpew5m" path="res://Assets/Graphics/upgradebase.png" id="4_2246s"]
 [ext_resource type="Texture2D" uid="uid://bmncj0tysa700" path="res://Assets/Graphics/enemyupgrade2.png" id="5_ryf15"]
 [ext_resource type="Texture2D" uid="uid://d2uibdek00eff" path="res://Assets/Graphics/enemyupgrade3.png" id="6_mmixe"]
-<<<<<<< Updated upstream
 [ext_resource type="Texture2D" uid="uid://27ww0t8edvdw" path="res://Assets/Graphics/heartupgrade.png" id="8_g0wmg"]
 [ext_resource type="Texture2D" uid="uid://di8tj7qnyq4ho" path="res://Assets/Graphics/fireupgrade.png" id="9_4vbiv"]
 [ext_resource type="Texture2D" uid="uid://cksoipjm6bq0s" path="res://Assets/Graphics/moreenemyupgrade.png" id="10_3r70p"]
@@ -21,9 +20,6 @@
 [ext_resource type="Texture2D" uid="uid://cjm8ujetjhu2y" path="res://Assets/Graphics/sound_off.png" id="16_lkjmk"]
 [ext_resource type="Texture2D" uid="uid://ftmoj6ic2pxw" path="res://Assets/Graphics/sound_on.png" id="16_smy1h"]
 [ext_resource type="Texture2D" uid="uid://bd0xvp3tvww6u" path="res://Assets/Graphics/Music_off.png" id="18_d42i4"]
-=======
-[ext_resource type="Texture2D" uid="uid://cesfpyt0kvuqo" path="res://Assets/Graphics/boss.png" id="8_mmixe"]
->>>>>>> Stashed changes
 
 [node name="UI" type="Control" unique_id=274697119]
 process_mode = 3
@@ -45,7 +41,6 @@ position = Vector2(576, 320)
 scale = Vector2(5, 5)
 texture = ExtResource("3_nf4gj")
 script = ExtResource("3_ryf15")
-<<<<<<< Updated upstream
 
 [node name="Enemyupgrade2" type="Sprite2D" parent="MarginContainer/Menu" unique_id=65124083]
 position = Vector2(-27.199993, 1.9073486e-06)
@@ -56,43 +51,6 @@ texture = ExtResource("5_ryf15")
 position = Vector2(-57.600006, 1.9073486e-06)
 scale = Vector2(0.99999994, 0.99999994)
 texture = ExtResource("6_mmixe")
-=======
-
-[node name="UpgradeBase" type="TextureButton" parent="MarginContainer/Menu" unique_id=334203149]
-offset_left = -8.000013
-offset_top = -8.0
-offset_right = 7.9999866
-offset_bottom = 8.0
-texture_normal = ExtResource("4_2246s")
-
-[node name="EnemyUpgrade1" type="TextureButton" parent="MarginContainer/Menu" unique_id=460093204]
-offset_left = -30.400013
-offset_top = -7.999999
-offset_right = -14.400013
-offset_bottom = 8.000001
-texture_normal = ExtResource("4_smcll")
-
-[node name="EnemyUpgrade2" type="TextureButton" parent="MarginContainer/Menu" unique_id=1503508934]
-offset_left = -54.400013
-offset_top = -8.0
-offset_right = -38.400013
-offset_bottom = 8.0
-texture_normal = ExtResource("5_ryf15")
-
-[node name="EnemyUpgrade3" type="TextureButton" parent="MarginContainer/Menu" unique_id=453051912]
-offset_left = -78.40001
-offset_top = -8.000002
-offset_right = -62.40001
-offset_bottom = 8.0
-texture_normal = ExtResource("6_mmixe")
-
-[node name="BossUpgrade" type="TextureButton" parent="MarginContainer/Menu" unique_id=1356959031]
-offset_left = -102.40002
-offset_top = -8.000002
-offset_right = -82.40002
-offset_bottom = 7.999998
-texture_normal = ExtResource("8_mmixe")
->>>>>>> Stashed changes
 
 [node name="UpgradeBase" type="TextureButton" parent="MarginContainer/Menu" unique_id=334203149]
 offset_left = -8.000013
@@ -147,7 +105,6 @@ theme_override_font_sizes/font_size = 24
 text = "Points: 0"
 metadata/_edit_use_anchors_ = true
 
-<<<<<<< Updated upstream
 [node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=677979208]
 layout_mode = 2
 size_flags_horizontal = 8
@@ -176,10 +133,3 @@ texture_pressed = ExtResource("18_d42i4")
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Sound" to="." method="_on_sound_toggled"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Music" to="." method="_on_music_toggled"]
-=======
-[connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/EnemyUpgrade1" to="MarginContainer/Menu" method="_on_enemy_upgrade_1_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/EnemyUpgrade2" to="MarginContainer/Menu" method="_on_enemy_upgrade_2_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/EnemyUpgrade3" to="MarginContainer/Menu" method="_on_enemy_upgrade_3_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/BossUpgrade" to="MarginContainer/Menu" method="_on_boss_upgrade_pressed"]
->>>>>>> Stashed changes

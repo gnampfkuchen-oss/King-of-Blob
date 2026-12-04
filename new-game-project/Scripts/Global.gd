@@ -10,12 +10,11 @@ func _ready() -> void:
 
 #Upgrades
 var upgrades: = {
-	"base":false,
 	"enemy2":false,
 	"enemy3":false,
 	"boss":false,
-	"points1_5":false,
+	"points15":false,
 	"points2":false,
-	"points2_5":false,
+	"points25":false,
 	"points3":false
 }

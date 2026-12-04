@@ -90,13 +90,6 @@ func clamp_to_screen() -> void:
 	var rect := get_viewport_rect()
 	position.x = clamp(position.x, 0.0, rect.size.x - 50)
 
-<<<<<<< Updated upstream
-=======
-
-func _on_lose_finished() -> void:
-	$Countdown.play()
-
->>>>>>> Stashed changes
 func _on_countdown_finished() -> void:
 	$CollisionShape2D.set_deferred("disabled", false)
 	gravity = 15
@@ -142,18 +135,9 @@ func die(cause):
 	$CollisionShape2D.set_deferred("disabled", true)
 	
 	if cause == "fire":
-<<<<<<< Updated upstream
 		await get_tree().create_timer(0.5).timeout
-=======
-		await get_tree().create_timer(0.3).timeout
->>>>>>> Stashed changes
 	else:
 		await get_tree().create_timer(1).timeout
 	ConfigFileHandler.save_vars()
 	ConfigFileHandler.save_upgrades()
-<<<<<<< Updated upstream
 	get_tree().reload_current_scene()
-=======
-	$/root/Main/UI/MarginContainer/Menu.show()
-	
->>>>>>> Stashed changes

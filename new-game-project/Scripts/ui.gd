@@ -2,13 +2,8 @@ extends Control
 
 
 func _ready() -> void:
-<<<<<<< Updated upstream
 	$MarginContainer/HBoxContainer/Music.button_pressed = not Global.music
 	$MarginContainer/HBoxContainer/Sound.button_pressed = not Global.sfx
-=======
-	pass
-
->>>>>>> Stashed changes
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
