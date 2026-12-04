@@ -21,18 +21,24 @@ func _on_timer_timeout() -> void:
 
 func spawnenemy():
 	var enemy
-	var randperc = randf()
-	if randperc < enemy1:
+	var randperc = ["1"]
+	var randp = "1"
+	if Global.upgrades["enemy2"]:
+		randperc.append("2")
+	if Global.upgrades["enemy3"]:
+		randperc.append("3")
+	randp = randperc.pick_random()
+	if randp == "1":
 		if randf() < 0.8:
 			enemy = spawn_scene1.instantiate()
 			enemy.name = "enemy1"
 		else:
 			enemy = spawn_scene4.instantiate()
 			enemy.name = "fire"
-	elif randperc < enemy2 and randperc > enemy1:
+	elif randp == "2":
 		enemy = spawn_scene2.instantiate()
 		enemy.name = "enemy2"
-	elif randperc < enemy3 and randperc > enemy2:
+	elif randp == "3":
 		enemy = spawn_scene3.instantiate()
 		enemy.name = "enemy3"
 	enemy.global_position = global_position
