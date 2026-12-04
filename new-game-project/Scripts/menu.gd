@@ -77,7 +77,7 @@ func _process(_delta: float) -> void:
 
 
 func _on_upgrade_base_pressed() -> void:
-	if Global.points >= base_price:
+	if Global.points >= base_price and not Global.upgrades["base"]:
 		$UpgradeBase.modulate = Color.WHITE
 		Global.points -= base_price
 		Global.upgrades["base"] = true
@@ -87,7 +87,7 @@ func _on_upgrade_base_pressed() -> void:
 
 
 func _on_boss_pressed() -> void:
-	if Global.points >= boss_price:
+	if Global.points >= boss_price and not Global.upgrades["base"]:
 		$Boss.modulate = Color.WHITE
 		Global.points -= boss_price
 		Global.upgrades["boss"] = true
@@ -97,7 +97,7 @@ func _on_boss_pressed() -> void:
 
 
 func _on_enemy_2_pressed() -> void:
-	if Global.points >= enemy2_price:
+	if Global.points >= enemy2_price and not Global.upgrades["enemy2"]:
 		$Enemy2.modulate = Color.WHITE
 		Global.points -= enemy2_price
 		Global.upgrades["enemy2"] = true
@@ -107,7 +107,7 @@ func _on_enemy_2_pressed() -> void:
 
 
 func _on_enemy_3_pressed() -> void:
-	if Global.points >= enemy3_price:
+	if Global.points >= enemy3_price and not Global.upgrades["enemy3"]:
 		$Enemy3.modulate = Color.WHITE
 		Global.points -= enemy3_price
 		Global.upgrades["enemy3"] = true
@@ -117,7 +117,7 @@ func _on_enemy_3_pressed() -> void:
 
 
 func _on_heart_pressed() -> void:
-	if Global.points >= heart_price:
+	if Global.points >= heart_price and not Global.upgrades["heart"]:
 		$Heart.modulate = Color.WHITE
 		Global.points -= heart_price
 		Global.upgrades["heart"] = true
@@ -127,7 +127,7 @@ func _on_heart_pressed() -> void:
 
 
 func _on_jump_pressed() -> void:
-	if Global.points >= jump_price:
+	if Global.points >= jump_price and not Global.upgrades["jump"]:
 		$Jump.modulate = Color.WHITE
 		Global.points -= jump_price
 		Global.upgrades["jump"] = true
@@ -137,7 +137,7 @@ func _on_jump_pressed() -> void:
 
 
 func _on_more_enemy_pressed() -> void:
-	if Global.points >= moreenemy_price:
+	if Global.points >= moreenemy_price and not Global.upgrades["more_enemys"]:
 		$MoreEnemys.modulate = Color.WHITE
 		Global.points -= moreenemy_price
 		Global.upgrades["more_enemys"] = true
@@ -147,7 +147,7 @@ func _on_more_enemy_pressed() -> void:
 
 
 func _on_fire_pressed() -> void:
-	if Global.points >= fire_price:
+	if Global.points >= fire_price and not Global.upgrades["fire"]:
 		$Fire.modulate = Color.WHITE
 		Global.points -= fire_price
 		Global.upgrades["fire"] = true
@@ -157,7 +157,7 @@ func _on_fire_pressed() -> void:
 
 
 func _on_speed_pressed() -> void:
-	if Global.points >= speed_price:
+	if Global.points >= speed_price and not Global.upgrades["speed"]:
 		$Speed.modulate = Color.WHITE
 		Global.points -= speed_price
 		Global.upgrades["speed"] = true
@@ -167,7 +167,7 @@ func _on_speed_pressed() -> void:
 
 
 func _on_coins_1_5_pressed() -> void:
-	if Global.points >= coins1_5_price:
+	if Global.points >= coins1_5_price and not Global.upgrades["points1_5"]:
 		$Coins1_5.modulate = Color.WHITE
 		Global.points -= coins1_5_price
 		Global.upgrades["points1_5"] = true
@@ -177,7 +177,7 @@ func _on_coins_1_5_pressed() -> void:
 
 
 func _on_coins_2_pressed() -> void:
-	if Global.points >= coins2_price:
+	if Global.points >= coins2_price and not Global.upgrades["points2"]:
 		$Coins2.modulate = Color.WHITE
 		Global.points -= coins2_price
 		Global.upgrades["points2"] = true
@@ -187,7 +187,7 @@ func _on_coins_2_pressed() -> void:
 
 
 func _on_coins_2_5_pressed() -> void:
-	if Global.points >= coins2_5_price:
+	if Global.points >= coins2_5_price and not Global.upgrades["points2_5"]:
 		$Coins2_5.modulate = Color.WHITE
 		Global.points -= coins2_5_price
 		Global.upgrades["points2_5"] = true
