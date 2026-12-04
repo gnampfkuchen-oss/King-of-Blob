@@ -67,12 +67,12 @@ rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_ukjjc")
 
-[node name="Swordon" type="AudioStreamPlayer2D" parent="." unique_id=1747975038]
+[node name="Swordon" type="AudioStreamPlayer" parent="." unique_id=1089067234]
 stream = ExtResource("7_yq25j")
 volume_db = 3.0
 bus = &"SFX"
 
-[node name="Swordof" type="AudioStreamPlayer2D" parent="." unique_id=378244831]
+[node name="Swordof" type="AudioStreamPlayer" parent="." unique_id=893050825]
 stream = ExtResource("8_odcco")
 bus = &"SFX"
 

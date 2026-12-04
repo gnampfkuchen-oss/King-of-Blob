@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b162t3u6k4euf" path="res://Scripts/music.gd" id="1_qxpp0"]
 [ext_resource type="AudioStream" uid="uid://drino3ieo7xou" path="res://Assets/Sounds/music.mp3" id="3_476t3"]
+[ext_resource type="AudioStream" uid="uid://bsw5d56vecimg" path="res://Assets/Sounds/Bossmusic.wav" id="3_vi5kw"]
 
 [node name="Music" type="Node2D" unique_id=528700020]
 script = ExtResource("1_qxpp0")
@@ -12,4 +13,11 @@ volume_db = -7.0
 autoplay = true
 bus = &"Music"
 
+[node name="Bossmusic" type="AudioStreamPlayer" parent="." unique_id=1936994401]
+stream = ExtResource("3_vi5kw")
+volume_db = 3.0
+pitch_scale = 1.01
+bus = &"Music"
+
 [connection signal="finished" from="Background" to="." method="_on_background_finished"]
+[connection signal="finished" from="Bossmusic" to="." method="_on_bossmusic_finished"]
