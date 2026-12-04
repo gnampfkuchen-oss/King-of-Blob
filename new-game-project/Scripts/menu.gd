@@ -13,6 +13,8 @@ extends Sprite2D
 @export var coins2_price = 0
 @export var coins2_5_price = 0
 var done = true
+
+
 func _ready():
 	hide()
 	$UpgradeBase.modulate = Color.DIM_GRAY

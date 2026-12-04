@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cgtoyrtunu8kv" path="res://Assets/Graphics/menu.png" id="3_nf4gj"]
 [ext_resource type="Script" uid="uid://cxva8a7ej8si6" path="res://Scripts/menu.gd" id="3_ryf15"]
 [ext_resource type="Texture2D" uid="uid://bj61flfqpew5m" path="res://Assets/Graphics/upgradebase.png" id="4_2246s"]
+[ext_resource type="Texture2D" uid="uid://dle5cf5b8l3n8" path="res://Assets/Graphics/connection.png" id="4_v4f2e"]
 [ext_resource type="Texture2D" uid="uid://bmncj0tysa700" path="res://Assets/Graphics/enemyupgrade2.png" id="5_ryf15"]
 [ext_resource type="Texture2D" uid="uid://d2uibdek00eff" path="res://Assets/Graphics/enemyupgrade3.png" id="6_mmixe"]
 [ext_resource type="Texture2D" uid="uid://27ww0t8edvdw" path="res://Assets/Graphics/heartupgrade.png" id="8_g0wmg"]
@@ -37,44 +38,95 @@ theme_override_constants/margin_top = 18
 theme_override_constants/margin_right = 41
 
 [node name="Menu" type="Sprite2D" parent="MarginContainer" unique_id=1291502981]
-position = Vector2(576, 320)
+position = Vector2(576, 323)
 scale = Vector2(5, 5)
 texture = ExtResource("3_nf4gj")
 script = ExtResource("3_ryf15")
 
+[node name="connections" type="Node2D" parent="MarginContainer/Menu" unique_id=991303834]
+
+[node name="Connection" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=953342791]
+position = Vector2(-40.000004, 0.39999732)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection2" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=1700357745]
+position = Vector2(-68.200005, 0.3999977)
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection3" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=575821167]
+position = Vector2(-14.000015, 0.4000023)
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection4" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=1132684463]
+position = Vector2(-1.5854836e-05, 13.800002)
+rotation = 1.5707964
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection5" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=704048513]
+position = Vector2(-1.5854836e-05, 37.2)
+rotation = 1.5707964
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection6" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=348112499]
+position = Vector2(-7.400016, -12.199997)
+rotation = 1.012291
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection7" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=1783626333]
+position = Vector2(-28.200018, -33.4)
+rotation = 0.6632251
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection8" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=1630620110]
+position = Vector2(15.799992, -13.800003)
+rotation = 2.4085543
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection9" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=2095557237]
+position = Vector2(16.599993, 1.9999981)
+rotation = 3.275983
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection10" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=686265960]
+position = Vector2(42.59999, 11.999998)
+rotation = 3.7419858
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
+[node name="Connection11" type="Sprite2D" parent="MarginContainer/Menu/connections" unique_id=381073319]
+position = Vector2(67.19999, 27.999996)
+rotation = 3.7419858
+scale = Vector2(0.99999976, 0.99999976)
+texture = ExtResource("4_v4f2e")
+
 [node name="UpgradeBase" type="TextureButton" parent="MarginContainer/Menu" unique_id=334203149]
-offset_left = -8.000013
+offset_left = -8.000015
 offset_top = -8.0
-offset_right = 7.9999866
+offset_right = 7.9999847
 offset_bottom = 8.0
 texture_normal = ExtResource("4_2246s")
 
 [node name="Boss" type="TextureButton" parent="MarginContainer/Menu" unique_id=214708192]
 offset_left = -89.6
-offset_top = -7.9999976
+offset_top = -8.0
 offset_right = -73.6
-offset_bottom = 8.000002
+offset_bottom = 8.0
 texture_normal = ExtResource("13_fcexb")
 
-[node name="Enemy2" type="TextureButton" parent="MarginContainer/Menu" unique_id=1624204500]
-offset_left = -35.199997
-offset_top = -7.9999995
-offset_right = -19.199997
-offset_bottom = 8.0
-texture_normal = ExtResource("5_ryf15")
-
-[node name="Enemy3" type="TextureButton" parent="MarginContainer/Menu" unique_id=1701890404]
-offset_left = -62.399998
-offset_top = -8.0
-offset_right = -46.399998
-offset_bottom = 8.0
-texture_normal = ExtResource("6_mmixe")
-
 [node name="Heart" type="TextureButton" parent="MarginContainer/Menu" unique_id=43739760]
-offset_left = 30.399994
-offset_top = -35.199997
-offset_right = 46.399994
-offset_bottom = -19.199997
+offset_left = 22.999985
+offset_top = -35.4
+offset_right = 38.999985
+offset_bottom = -19.400002
 texture_normal = ExtResource("8_g0wmg")
 
 [node name="Jump" type="TextureButton" parent="MarginContainer/Menu" unique_id=1718485940]
@@ -84,18 +136,11 @@ offset_right = -33.59999
 offset_bottom = -33.6
 texture_normal = ExtResource("15_fe2sg")
 
-[node name="MoreEnemy" type="TextureButton" parent="MarginContainer/Menu" unique_id=80413164]
-offset_left = -8.000008
-offset_top = 16.0
-offset_right = 7.9999924
-offset_bottom = 32.0
-texture_normal = ExtResource("10_3r70p")
-
 [node name="Fire" type="TextureButton" parent="MarginContainer/Menu" unique_id=1615621230]
 offset_left = -8.0
-offset_top = 38.399998
+offset_top = 38.399994
 offset_right = 8.0
-offset_bottom = 54.4
+offset_bottom = 54.399998
 texture_normal = ExtResource("9_4vbiv")
 
 [node name="Speed" type="TextureButton" parent="MarginContainer/Menu" unique_id=2129274266]
@@ -106,25 +151,46 @@ offset_bottom = -15.999992
 texture_normal = ExtResource("14_v4f2e")
 
 [node name="Coins1_5" type="TextureButton" parent="MarginContainer/Menu" unique_id=942820642]
-offset_left = 20.799995
+offset_left = 20.799988
 offset_top = -3.2000008
-offset_right = 36.799995
+offset_right = 36.799988
 offset_bottom = 12.799999
 texture_normal = ExtResource("11_8fs27")
 
 [node name="Coins2" type="TextureButton" parent="MarginContainer/Menu" unique_id=161893540]
-offset_left = 46.4
-offset_top = 11.200001
-offset_right = 62.4
-offset_bottom = 27.2
+offset_left = 46.399994
+offset_top = 11.199997
+offset_right = 62.399994
+offset_bottom = 27.199997
 texture_normal = ExtResource("12_whq80")
 
 [node name="Coins2_5" type="TextureButton" parent="MarginContainer/Menu" unique_id=1378100830]
-offset_left = 72.0
-offset_top = 27.199997
-offset_right = 88.0
-offset_bottom = 43.199997
+offset_left = 69.599976
+offset_top = 29.199997
+offset_right = 85.599976
+offset_bottom = 45.199997
 texture_normal = ExtResource("13_kuui0")
+
+[node name="Enemy2" type="TextureButton" parent="MarginContainer/Menu" unique_id=1624204500]
+offset_left = -35.200012
+offset_top = -8.0
+offset_right = -19.200012
+offset_bottom = 8.0
+texture_normal = ExtResource("5_ryf15")
+
+[node name="MoreEnemy" type="TextureButton" parent="MarginContainer/Menu" unique_id=80413164]
+offset_left = -8.000015
+offset_top = 16.0
+offset_right = 7.9999847
+offset_bottom = 32.0
+texture_normal = ExtResource("10_3r70p")
+
+[node name="Enemy3" type="TextureButton" parent="MarginContainer/Menu" unique_id=1701890404]
+offset_left = -62.4
+offset_top = -8.0
+offset_right = -46.4
+offset_bottom = 8.0
+texture_normal = ExtResource("6_mmixe")
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
@@ -163,15 +229,15 @@ texture_pressed = ExtResource("18_d42i4")
 
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu" method="_on_boss_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/Enemy2" to="MarginContainer/Menu" method="_on_enemy_2_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/Enemy3" to="MarginContainer/Menu" method="_on_enemy_3_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Heart" to="MarginContainer/Menu" method="_on_heart_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu" method="_on_jump_pressed"]
-[connection signal="pressed" from="MarginContainer/Menu/MoreEnemy" to="MarginContainer/Menu" method="_on_more_enemy_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Fire" to="MarginContainer/Menu" method="_on_fire_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Speed" to="MarginContainer/Menu" method="_on_speed_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Coins1_5" to="MarginContainer/Menu" method="_on_coins_1_5_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Coins2" to="MarginContainer/Menu" method="_on_coins_2_pressed"]
 [connection signal="pressed" from="MarginContainer/Menu/Coins2_5" to="MarginContainer/Menu" method="_on_coins_2_5_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Enemy2" to="MarginContainer/Menu" method="_on_enemy_2_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/MoreEnemy" to="MarginContainer/Menu" method="_on_more_enemy_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Enemy3" to="MarginContainer/Menu" method="_on_enemy_3_pressed"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Sound" to="." method="_on_sound_toggled"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Music" to="." method="_on_music_toggled"]
