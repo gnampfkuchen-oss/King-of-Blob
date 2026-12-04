@@ -22,7 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://cjm8ujetjhu2y" path="res://Assets/Graphics/sound_off.png" id="16_lkjmk"]
 [ext_resource type="Texture2D" uid="uid://ftmoj6ic2pxw" path="res://Assets/Graphics/sound_on.png" id="16_smy1h"]
 [ext_resource type="Texture2D" uid="uid://bd0xvp3tvww6u" path="res://Assets/Graphics/Music_off.png" id="18_d42i4"]
-[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="19_85lyl"]
+[ext_resource type="Texture2D" uid="uid://dhkdmpecy21dw" path="res://Assets/Graphics/reload.png" id="19_mplvk"]
 [ext_resource type="PackedScene" uid="uid://cchdruwfoh7kc" path="res://Scenes/tooltip.tscn" id="22_fe2sg"]
 [ext_resource type="AudioStream" uid="uid://q0038aqv2a6v" path="res://Assets/Sounds/purchase.wav" id="24_85lyl"]
 
@@ -201,11 +201,11 @@ texture_normal = ExtResource("6_mmixe")
 scale = Vector2(0.2, 0.2)
 
 [node name="Reset" type="TextureButton" parent="MarginContainer/Menu" unique_id=284970256]
-offset_left = -59.2
-offset_top = -64.0
-offset_right = 68.8
-offset_bottom = 64.0
-texture_normal = ExtResource("19_85lyl")
+offset_left = 14.799995
+offset_top = 47.400005
+offset_right = 28.799995
+offset_bottom = 61.400005
+texture_normal = ExtResource("19_mplvk")
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
