@@ -35,7 +35,7 @@ var tooltips: = {
 	"heart": "You get an extra life each round.",
 	"more_enemys": "More enemys spawn.",
 	"jump": "You jump higher.",
-	"fire": "You don't get any damage from the burning enemys.",
+	"fire": "Less fire enemies spawn.",
 	"speed": "You get faster.",
 }
 
@@ -44,7 +44,7 @@ var prices: = {
 	"enemy2":"10 Points",
 	"enemy3":"50 Points",
 	"boss":"1000 Points",
-	"points1_5":"100 Points",
+	"points1_5":"50 Points",
 	"points2":"200 Points",
 	"points2_5":"300 Points",
 	"heart": "300 Points",
@@ -94,8 +94,8 @@ func reset():
 		"enemy2":"10 Points",
 		"enemy3":"50 Points",
 		"boss":"1000 Points",
-		"points1_5":"100 Points",
-		"points2":"200 Points",
+		"points1_5":"50 Points",
+		"points2":"150 Points",
 		"points2_5":"300 Points",
 		"heart": "300 Points",
 		"more_enemys": "100 Points",

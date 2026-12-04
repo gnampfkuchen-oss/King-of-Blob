@@ -11,8 +11,8 @@ signal points
 @export var moreenemy_price = 100
 @export var fire_price = 500
 @export var speed_price = 200
-@export var coins1_5_price = 100
-@export var coins2_price = 200
+@export var coins1_5_price = 50
+@export var coins2_price = 150
 @export var coins2_5_price = 300
 var done = true
 
