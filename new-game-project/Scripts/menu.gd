@@ -18,3 +18,69 @@ func _on_upgrade_base_pressed() -> void:
 	if Global.points >= base_price:
 		$UpgradeBase.texture_normal = base_enabled
 		Global.points -= base_price
+
+
+func _on_boss_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_enemy_2_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_enemy_3_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_heart_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_jump_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_more_enemy_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_fire_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_speed_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_coins_1_5_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_coins_2_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
+
+
+func _on_coins_2_5_pressed() -> void:
+	if Global.points >= base_price:
+		$UpgradeBase.texture_normal = base_enabled
+		Global.points -= base_price
