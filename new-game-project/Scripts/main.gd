@@ -14,7 +14,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	if (Global.points >= 1000) and (not spawned):
+	if Global.upgrades["boss"] and (not spawned):
 		var enemy_instance = BOSS_SCENE.instantiate()
 		enemy_instance.attak.connect($"SpawnerL"._on_spawn_wave)
 		enemy_instance.attak.connect($"SpawnerR"._on_spawn_wave)
