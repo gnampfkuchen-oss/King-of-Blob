@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://cjm8ujetjhu2y" path="res://Assets/Graphics/sound_off.png" id="16_lkjmk"]
 [ext_resource type="Texture2D" uid="uid://ftmoj6ic2pxw" path="res://Assets/Graphics/sound_on.png" id="16_smy1h"]
 [ext_resource type="Texture2D" uid="uid://bd0xvp3tvww6u" path="res://Assets/Graphics/Music_off.png" id="18_d42i4"]
+[ext_resource type="Texture2D" uid="uid://4q335xxs2p" path="res://icon.svg" id="19_85lyl"]
 [ext_resource type="PackedScene" uid="uid://cchdruwfoh7kc" path="res://Scenes/tooltip.tscn" id="22_fe2sg"]
 
 [node name="UI" type="Control" unique_id=274697119]
@@ -198,6 +199,13 @@ texture_normal = ExtResource("6_mmixe")
 [node name="Tooltip" parent="MarginContainer/Menu" unique_id=1023508427 instance=ExtResource("22_fe2sg")]
 scale = Vector2(0.2, 0.2)
 script = null
+
+[node name="Reset" type="TextureButton" parent="MarginContainer/Menu" unique_id=284970256]
+offset_left = -115.2
+offset_top = -64.6
+offset_right = -75.2
+offset_bottom = -24.599998
+texture_normal = ExtResource("19_85lyl")
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2

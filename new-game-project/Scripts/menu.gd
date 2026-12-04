@@ -194,3 +194,7 @@ func _on_coins_2_5_pressed() -> void:
 		ConfigFileHandler.save_vars()
 		ConfigFileHandler.save_upgrades()
 		points.emit()
+
+
+func _on_reset_pressed() -> void:
+	pass # Replace with function body.
