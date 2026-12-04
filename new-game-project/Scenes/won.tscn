@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://ctjbxc30ymg44"]
 
 [ext_resource type="Script" uid="uid://435pg33xokjp" path="res://Scripts/won.gd" id="1_d780e"]
-[ext_resource type="Texture2D" uid="uid://cuk6qiaxgsvlj" path="res://Assets/Graphics/tronesaawon1.png" id="2_d780e"]
 [ext_resource type="Texture2D" uid="uid://bs7yiqvw2637m" path="res://Assets/Graphics/tronesaawon2.png" id="3_3eqmr"]
+[ext_resource type="Texture2D" uid="uid://bo3qamcxayvc6" path="res://Assets/Graphics/tronesaalwon.png" id="3_d780e"]
 [ext_resource type="FontFile" uid="uid://b65vgsjbe3pqt" path="res://Assets/Thin Sans.ttf" id="4_0wrid"]
 [ext_resource type="AudioStream" uid="uid://csfjaw6jhejve" path="res://Assets/Sounds/win.mp3" id="5_d780e"]
 
@@ -10,14 +10,14 @@
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_d780e")
+"texture": ExtResource("3_3eqmr")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_3eqmr")
+"texture": ExtResource("3_d780e")
 }],
 "loop": 1,
 "name": &"won",
-"speed": 3.0
+"speed": 4.0
 }]
 
 [node name="Won" type="Node2D" unique_id=31788702]
@@ -29,7 +29,7 @@ script = ExtResource("1_d780e")
 position = Vector2(-9.536743e-06, 2.193451e-05)
 sprite_frames = SubResource("SpriteFrames_ejmsa")
 animation = &"won"
-frame_progress = 0.64241725
+frame_progress = 0.5764187
 
 [node name="Fanfare" type="AudioStreamPlayer" parent="." unique_id=300867352]
 stream = ExtResource("5_d780e")
