@@ -31,35 +31,37 @@ func _ready():
 		$UpgradeBase.modulate = Color.WHITE
 		
 	if Global.upgrades["boss"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Boss.modulate = Color.WHITE
 		
 	if Global.upgrades["enemy2"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Enemy2.modulate = Color.WHITE
 		
 	if Global.upgrades["enemy3"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Enemy3.modulate = Color.WHITE
 		
 	if Global.upgrades["heart"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Heart.modulate = Color.WHITE
 		
 	if Global.upgrades["jump"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Jump.modulate = Color.WHITE
 		
 	if Global.upgrades["fire"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$MoreEnemy.modulate = Color.WHITE
 		
 	if Global.upgrades["speed"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Fire.modulate = Color.WHITE
 		
 	if Global.upgrades["points1_5"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Speed.modulate = Color.WHITE
 		
 	if Global.upgrades["points2"]:
-		$UpgradeBase.modulate = Color.WHITE
+		$Coins1_5.modulate = Color.WHITE
 		
 	if Global.upgrades["points2_5"]:
-		$UpgradeBase.modulate = Color.WHITE
-		
+		$Coins2.modulate = Color.WHITE
+	
+	if Global.upgrades["points2_5"]:
+		$Coins2_5.modulate = Color.WHITE
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
