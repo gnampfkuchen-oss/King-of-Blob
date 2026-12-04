@@ -18,8 +18,8 @@ var upgrades: = {
 	"points2":false,
 	"points2_5":false,
 	"heart": false,
-	"jump": false,
 	"more_enemys": false,
+	"jump": false,
 	"fire": false,
 	"speed": false,
 }

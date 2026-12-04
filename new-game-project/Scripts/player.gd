@@ -23,7 +23,7 @@ func _ready() -> void:
 	if Global.upgrades["heart"]:
 		extra_lifes += 1
 	if Global.upgrades["speed"]:
-		speed_boost = 1.1
+		speed_boost = 1.05
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
