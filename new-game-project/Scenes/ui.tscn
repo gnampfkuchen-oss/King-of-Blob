@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://b65vgsjbe3pqt" path="res://Assets/Thin Sans.ttf" id="1_jxero"]
 [ext_resource type="Script" uid="uid://c2yqybr8u0cd" path="res://Scripts/ui.gd" id="1_nf4gj"]
+[ext_resource type="Script" uid="uid://crvn3ue75tmpo" path="res://Scenes/margin_container.gd" id="2_jd57c"]
 [ext_resource type="Texture2D" uid="uid://cgtoyrtunu8kv" path="res://Assets/Graphics/menu.png" id="3_nf4gj"]
 [ext_resource type="Script" uid="uid://cxva8a7ej8si6" path="res://Scripts/menu.gd" id="3_ryf15"]
 [ext_resource type="Texture2D" uid="uid://bj61flfqpew5m" path="res://Assets/Graphics/upgradebase.png" id="4_2246s"]
@@ -37,6 +38,7 @@ offset_bottom = 648.0
 theme_override_constants/margin_left = 50
 theme_override_constants/margin_top = 18
 theme_override_constants/margin_right = 41
+script = ExtResource("2_jd57c")
 
 [node name="Menu" type="Sprite2D" parent="MarginContainer" unique_id=1291502981]
 position = Vector2(576, 323)
@@ -194,11 +196,8 @@ offset_bottom = 8.0
 texture_normal = ExtResource("6_mmixe")
 
 [node name="Tooltip" parent="MarginContainer/Menu" unique_id=1023508427 instance=ExtResource("22_fe2sg")]
-offset_left = -64.00001
-offset_top = -27.8
-offset_right = -64.00001
-offset_bottom = -27.8
 scale = Vector2(0.2, 0.2)
+script = null
 
 [node name="Points" type="Label" parent="MarginContainer" unique_id=984591047]
 layout_mode = 2
@@ -235,6 +234,7 @@ action_mode = 0
 texture_normal = ExtResource("15_kuui0")
 texture_pressed = ExtResource("18_d42i4")
 
+[connection signal="points" from="MarginContainer/Menu" to="MarginContainer" method="_on_menu_points"]
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
 [connection signal="mouse_entered" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu/Tooltip" method="_on_boss_mouse_entered"]
 [connection signal="mouse_exited" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu/Tooltip" method="_on_boss_mouse_exited"]
