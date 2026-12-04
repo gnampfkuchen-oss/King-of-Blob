@@ -35,7 +35,7 @@ shape = SubResource("RectangleShape2D_23856")
 position = Vector2(541, 153)
 
 [node name="UI" parent="." unique_id=1071254360 instance=ExtResource("2_21xkr")]
-z_index = 0
+z_index = 5
 offset_left = -19.0
 offset_top = 19.0
 offset_right = -19.0

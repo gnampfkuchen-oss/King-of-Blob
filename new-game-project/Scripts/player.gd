@@ -140,4 +140,6 @@ func die(cause):
 		await get_tree().create_timer(1).timeout
 	ConfigFileHandler.save_vars()
 	ConfigFileHandler.save_upgrades()
-	get_tree().reload_current_scene()
+	
+	$"/root/Main/UI/MarginContainer/Menu".show()
+	
