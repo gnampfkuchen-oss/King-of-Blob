@@ -9,6 +9,7 @@ var damage = 1
 var tween: Tween
 var dead:bool = false
 var extra_lifes = 0
+var speed_boost = 0
 
 signal point(pointss: int)
 signal shake(intensity, duration)
@@ -43,7 +44,7 @@ func _process(delta: float) -> void:
 		$AnimatedSprite2D.scale = Vector2(5, 5)
 		$AnimatedSprite2D.play("default")
 	
-	velocity.x =speed
+	velocity.x = speed 
 	velocity.y += gravity
 	velocity.y = clamp(velocity.y, -700.0, 700.0)
 	position += velocity * delta
