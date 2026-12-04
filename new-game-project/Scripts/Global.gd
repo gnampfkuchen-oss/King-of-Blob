@@ -38,3 +38,18 @@ var tooltips: = {
 	"fire": "You don't get any damage from the burning enemys.",
 	"speed": "You get faster.",
 }
+
+var prices: = {
+	"base": "",
+	"enemy2":"",
+	"enemy3":"",
+	"boss":"",
+	"points1_5":"",
+	"points2":"",
+	"points2_5":"",
+	"heart": "",
+	"more_enemys": "",
+	"jump": "",
+	"fire": "",
+	"speed": "",
+}
