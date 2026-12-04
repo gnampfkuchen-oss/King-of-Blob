@@ -16,5 +16,9 @@ var upgrades: = {
 	"points15":false,
 	"points2":false,
 	"points25":false,
-	"points3":false
+	"extra_life": false,
+	"higher_jump": false,
+	"more_enemys": false,
+	"no_firedamage": false,
+	"more_speed": false,
 }

@@ -35,3 +35,11 @@ func _on_music_toggled(toggled_on: bool) -> void:
 		AudioServer.set_bus_mute(AudioServer.get_bus_index("Music"),false)
 		Global.music = true
 	ConfigFileHandler.save_vars()
+
+
+func _on_enemy_3_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_coins_2_pressed() -> void:
+	pass # Replace with function body.

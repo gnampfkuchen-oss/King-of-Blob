@@ -162,5 +162,16 @@ texture_normal = ExtResource("15_kuui0")
 texture_pressed = ExtResource("18_d42i4")
 
 [connection signal="pressed" from="MarginContainer/Menu/UpgradeBase" to="MarginContainer/Menu" method="_on_upgrade_base_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Boss" to="MarginContainer/Menu" method="_on_boss_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Enemy2" to="MarginContainer/Menu" method="_on_enemy_2_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Enemy3" to="MarginContainer/Menu" method="_on_enemy_3_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Heart" to="MarginContainer/Menu" method="_on_heart_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Jump" to="MarginContainer/Menu" method="_on_jump_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/MoreEnemy" to="MarginContainer/Menu" method="_on_more_enemy_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Fire" to="MarginContainer/Menu" method="_on_fire_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Speed" to="MarginContainer/Menu" method="_on_speed_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Coins1_5" to="MarginContainer/Menu" method="_on_coins_1_5_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Coins2" to="MarginContainer/Menu" method="_on_coins_2_pressed"]
+[connection signal="pressed" from="MarginContainer/Menu/Coins2_5" to="MarginContainer/Menu" method="_on_coins_2_5_pressed"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Sound" to="." method="_on_sound_toggled"]
 [connection signal="toggled" from="MarginContainer/HBoxContainer/Music" to="." method="_on_music_toggled"]
