@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://ctjbxc30ymg44"]
+
+[ext_resource type="Script" uid="uid://435pg33xokjp" path="res://Scripts/won.gd" id="1_d780e"]
+[ext_resource type="Texture2D" uid="uid://cuk6qiaxgsvlj" path="res://Assets/Graphics/tronesaawon1.png" id="2_d780e"]
+[ext_resource type="Texture2D" uid="uid://bs7yiqvw2637m" path="res://Assets/Graphics/tronesaawon2.png" id="3_3eqmr"]
+[ext_resource type="FontFile" uid="uid://b65vgsjbe3pqt" path="res://Assets/Thin Sans.ttf" id="4_0wrid"]
+[ext_resource type="AudioStream" uid="uid://csfjaw6jhejve" path="res://Assets/Sounds/win.mp3" id="5_d780e"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ejmsa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_d780e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3eqmr")
+}],
+"loop": 1,
+"name": &"won",
+"speed": 3.0
+}]
+
+[node name="Won" type="Node2D" unique_id=31788702]
+position = Vector2(577.00006, 325.00003)
+scale = Vector2(5, 5)
+script = ExtResource("1_d780e")
+
+[node name="Animation" type="AnimatedSprite2D" parent="." unique_id=2146275335]
+position = Vector2(-9.536743e-06, 2.193451e-05)
+sprite_frames = SubResource("SpriteFrames_ejmsa")
+animation = &"won"
+frame_progress = 0.64241725
+
+[node name="Fanfare" type="AudioStreamPlayer" parent="." unique_id=300867352]
+stream = ExtResource("5_d780e")
+volume_db = 10.035
+autoplay = true
+bus = &"SFX"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=829737502]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=71518717]
+offset_left = 272.0
+offset_top = -1.0
+offset_right = 872.0
+offset_bottom = 99.0
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("4_0wrid")
+theme_override_font_sizes/font_size = 40
+text = "You are King of Blob!"
+
+[node name="Label2" type="Label" parent="CanvasLayer" unique_id=126231077]
+offset_left = 6.000061
+offset_top = 597.0
+offset_right = 1147.0
+offset_bottom = 642.0
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("4_0wrid")
+theme_override_font_sizes/font_size = 18
+text = "A Game by Jurek, Jakob and Elias                                                          Thank you for Playing!"
+horizontal_alignment = 1
