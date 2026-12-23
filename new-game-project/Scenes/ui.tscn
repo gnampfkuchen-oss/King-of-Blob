@@ -25,6 +25,19 @@
 [ext_resource type="PackedScene" uid="uid://cchdruwfoh7kc" path="res://Scenes/tooltip.tscn" id="22_fe2sg"]
 [ext_resource type="AudioStream" uid="uid://q0038aqv2a6v" path="res://Assets/Sounds/purchase.wav" id="24_85lyl"]
 
+[sub_resource type="InputEventKey" id="InputEventKey_85lyl"]
+device = -1
+keycode = 82
+unicode = 114
+
+[sub_resource type="InputEventKey" id="InputEventKey_mplvk"]
+device = -1
+keycode = 32
+unicode = 32
+
+[sub_resource type="Shortcut" id="Shortcut_ukyrk"]
+events = [SubResource("InputEventKey_85lyl"), SubResource("InputEventKey_mplvk")]
+
 [node name="UI" type="Control" unique_id=274697119]
 process_mode = 3
 z_index = 10
@@ -195,6 +208,7 @@ offset_left = -6.8000035
 offset_top = -59.199997
 offset_right = 7.1999965
 offset_bottom = -45.199997
+shortcut = SubResource("Shortcut_ukyrk")
 texture_normal = ExtResource("19_mplvk")
 
 [node name="Upgrade" type="AudioStreamPlayer" parent="MarginContainer/Menu" unique_id=1774774442]

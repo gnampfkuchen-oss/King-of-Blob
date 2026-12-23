@@ -16,7 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://bk75j7xl8dcxq" path="res://Assets/Graphics/tronesaal.png" id="12_6iyac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_23856"]
-size = Vector2(24.75, 11.618576)
+size = Vector2(21.348799, 17.680462)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6iyac"]
 
@@ -24,10 +24,10 @@ size = Vector2(24.75, 11.618576)
 position = Vector2(19, -19)
 script = ExtResource("1_8gbba")
 
-[node name="Arena" type="StaticBody2D" parent="." unique_id=1277637875]
+[node name="Arena" type="Area2D" parent="." unique_id=1206649559]
 
 [node name="ground" type="CollisionShape2D" parent="Arena" unique_id=302052746]
-position = Vector2(578.00006, 650.5)
+position = Vector2(551, 644.5)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 

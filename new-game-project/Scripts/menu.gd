@@ -85,7 +85,7 @@ func _on_upgrade_base_pressed() -> void:
 
 
 func _on_boss_pressed() -> void:
-	if Global.points >= boss_price and not Global.upgrades["base"]:
+	if Global.points >= boss_price and not Global.upgrades["boss"]:
 		$Upgrade.play()
 		$Boss.modulate = Color.WHITE
 		Global.points -= boss_price

@@ -13,6 +13,7 @@ var enemy3 = 1.0
 func _ready() -> void:
 	if Global.upgrades["fire"] == true:
 		pass
+	spawnenemy()
 
 func start_random_timer() -> void:
 	if Global.upgrades["more_enemys"]:
@@ -58,7 +59,7 @@ func spawnenemy():
 		enemy = spawn_scene3.instantiate()
 		enemy.name = "enemy3"
 	enemy.global_position = global_position
-	get_parent().add_child(enemy)
+	get_parent().add_child.call_deferred(enemy)
 	start_random_timer()
 
 func _on_spawn_wave(number):

@@ -2,39 +2,39 @@ extends CharacterBody2D
 
 var gravity = 0
 var speed = 140.0
-var max_speed = 350.0
-var acceleration = 920.0
-var deceleration = 4000.0
+var max_speed = 580.0
+var acceleration = 1500.0
+var deceleration = 4500.0
 var damage = 1
 var tween: Tween
 var dead:bool = false
 var extra_lifes = 1
-var speed_boost = 1
 
 signal point(pointss: int)
 signal shake(intensity, duration)
 
-# Called when the node enters the scene tree for the first time.
+
 func _ready() -> void:
 	gravity = 0
 	while not Input.is_action_pressed("right") and not Input.is_action_pressed("left") : await get_tree().process_frame
 	$hint.hide()
-	gravity = 15
+	gravity = 2000
 	if Global.upgrades["heart"]:
 		extra_lifes += 1
 	if Global.upgrades["speed"]:
-		speed_boost = 1.05
+		speed += 50
+		max_speed += 180
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+
+func _physics_process(delta: float) -> void:
 	if dead:
 		return
 	if Input.is_action_pressed("right") and not is_on_floor():
-		speed = move_toward(speed * speed_boost, 1 * max_speed, acceleration * (3 if speed < 0 else 1) * delta)
+		speed = move_toward(speed, 1 * max_speed, acceleration * (14 if speed < -150 else 1) * delta)
 	elif Input.is_action_pressed("left") and not is_on_floor():
-		speed = move_toward(speed * speed_boost, -1 * max_speed, acceleration * (3 if speed > 0 else 1) * delta)
+		speed = move_toward(speed, -1 * max_speed, acceleration * (14 if speed > 150 else 1) * delta)
 	else:
-		speed = move_toward(speed * speed_boost, 0.0, deceleration * delta)
+		speed = move_toward(speed, 0.0, deceleration * delta)
 
 	if velocity.y > 225:
 		squeeze()
@@ -47,24 +47,27 @@ func _process(delta: float) -> void:
 		$AnimatedSprite2D.play("default")
 	
 	velocity.x = speed 
-	velocity.y += gravity
-	velocity.y = clamp(velocity.y, -700.0, 700.0)
-	position += velocity * delta
+	velocity.y += gravity * delta
+	velocity.y = clamp(velocity.y, -1600.0, 1600.0)
 	move_and_slide()
 	clamp_to_screen()
 	
 
 func bouncefunc(force):
 	if Global.upgrades["jump"]:
-		velocity.y = -force -50
+		velocity.y = (-force -33) * 2
 	else:
-		velocity.y = -force 
+		velocity.y = (-force) * 2
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.name == "Arena":
+		gravity = 0
 		die("ground")
 
 func _on_area_2d_area_entered(area: Area2D) -> void:
+	if area.name == "Arena":
+		gravity = 0
+		die("ground")
 	if dead:
 		return
 	squash()
@@ -133,7 +136,6 @@ func reset_tween() -> void:
 	tween = create_tween()
 
 func die(cause):
-<<<<<<< HEAD
 			if dead:
 				return
 			dead = true
@@ -161,33 +163,3 @@ func die(cause):
 			ConfigFileHandler.save_upgrades()
 			
 			$"/root/Main/UI/MarginContainer/Menu".show()
-			
-=======
-	if dead:
-		return
-	dead = true
-	
-	if tween:
-		tween.kill()
-		$AnimatedSprite2D.scale = Vector2(5, 5)
-	
-	$AnimatedSprite2D.play("dead")
-	$lose.play()
-	$Slimeparticle/Slimeparticle1.emitting = true
-	$Slimeparticle/Slimeparticle2.emitting = true
-	$Slimeparticle/Slimeparticle3.emitting = true
-	
-	$CollisionShape2D.set_deferred("disabled", true)
-	
-	if cause == "fire" and extra_lifes < 1:
-		await get_tree().create_timer(0.5).timeout
-	elif cause == "fire" and extra_lifes >= 1:
-		extra_lifes -= 1
-	else:
-		await get_tree().create_timer(1).timeout
-	ConfigFileHandler.save_vars()
-	ConfigFileHandler.save_upgrades()
-	
-	$"/root/Main/UI/MarginContainer/Menu".show()
-	
->>>>>>> 43edd1c8949bbbdecf52697aecfab8191bea7b0d
