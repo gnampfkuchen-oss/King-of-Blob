@@ -60,12 +60,13 @@ height = 31.230452
 script = ExtResource("1_kkyjs")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1578832629]
+position = Vector2(0, 1.9999993)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_duldn")
-animation = &"smashed"
+animation = &"walk"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=893435763]
-position = Vector2(2.2737365e-13, -20.999998)
+position = Vector2(2.131628e-13, -16)
 rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_7m657")

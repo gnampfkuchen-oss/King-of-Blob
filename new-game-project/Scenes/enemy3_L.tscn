@@ -28,16 +28,17 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wj2ik"]
-radius = 25.926846
-height = 51.85369
+radius = 24.538214
+height = 49.076427
 
 [node name="enemy3" type="Area2D" unique_id=326283436]
 script = ExtResource("1_dvsmb")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=395247352]
+position = Vector2(0, -3.9999995)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_pw11d")
-animation = &"smashed"
+animation = &"walk"
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1301786473]
 position = Vector2(-1.1920929e-07, -8)

@@ -16,18 +16,17 @@
 [ext_resource type="Texture2D" uid="uid://bk75j7xl8dcxq" path="res://Assets/Graphics/tronesaal.png" id="12_6iyac"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_23856"]
-size = Vector2(21.348799, 17.680462)
+size = Vector2(19.457134, 7.829917)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_6iyac"]
 
 [node name="Main" type="Node2D" unique_id=942728068]
-position = Vector2(19, -19)
 script = ExtResource("1_8gbba")
 
 [node name="Arena" type="Area2D" parent="." unique_id=1206649559]
 
 [node name="ground" type="CollisionShape2D" parent="Arena" unique_id=302052746]
-position = Vector2(551, 644.5)
+position = Vector2(576, 623.49994)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 
@@ -36,13 +35,9 @@ position = Vector2(541, 153)
 
 [node name="UI" parent="." unique_id=1071254360 instance=ExtResource("2_21xkr")]
 z_index = 5
-offset_left = -19.0
-offset_top = 19.0
-offset_right = -19.0
-offset_bottom = 19.0
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1868890041]
-position = Vector2(557, 343)
+position = Vector2(576, 324)
 script = ExtResource("11_d1ilt")
 
 [node name="Background" type="CanvasLayer" parent="." unique_id=2030882292]
@@ -57,13 +52,12 @@ texture = ExtResource("12_6iyac")
 [node name="ceiling" type="StaticBody2D" parent="." unique_id=58544476]
 
 [node name="Area2D" type="CollisionShape2D" parent="ceiling" unique_id=1956731944]
-position = Vector2(557.00006, -5.000061)
+position = Vector2(576, -8.250002)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 
 [node name="touchcontrol" type="Node2D" parent="." unique_id=1406090449]
 visible = false
-position = Vector2(-19, 19)
 
 [node name="right" type="TouchScreenButton" parent="touchcontrol" unique_id=684215010]
 position = Vector2(864, 320)
@@ -80,7 +74,7 @@ action = "left"
 visibility_mode = 1
 
 [node name="SpawnerL" type="Node2D" parent="." unique_id=1427597293]
-position = Vector2(-100, 600)
+position = Vector2(-64, 584)
 script = ExtResource("1_bo1nx")
 spawn_scene1 = ExtResource("3_jjvhh")
 spawn_scene2 = ExtResource("8_6iyac")
@@ -91,7 +85,7 @@ spawn_scene4 = ExtResource("6_jkdf5")
 autostart = true
 
 [node name="SpawnerR" type="Node2D" parent="." unique_id=526468442]
-position = Vector2(1219, 600)
+position = Vector2(1216, 584)
 script = ExtResource("1_bo1nx")
 spawn_scene1 = ExtResource("5_kry3j")
 spawn_scene2 = ExtResource("4_hptm8")

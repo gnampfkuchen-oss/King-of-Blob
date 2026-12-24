@@ -6,8 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://c186htaw3stnl" path="res://Assets/Graphics/enemy3walk.png" id="4_fech1"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mn6dk"]
-radius = 25.926846
-height = 51.85369
+radius = 24.45929
+height = 49.968723
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qrom4"]
 animations = [{
@@ -40,8 +40,9 @@ scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_mn6dk")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1760980456]
+position = Vector2(0, -3.9999995)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_qrom4")
-animation = &"smashed"
+animation = &"walk"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

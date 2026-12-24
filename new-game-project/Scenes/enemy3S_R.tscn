@@ -68,14 +68,12 @@ height = 30.338152
 script = ExtResource("1_yojfh")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1411682658]
+position = Vector2(0, -20)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_huns2")
-animation = &"smashed"
-frame = 8
-frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1792099997]
-position = Vector2(-7.1525574e-07, -6.9999986)
+position = Vector2(-7.1525557e-07, -24.999998)
 rotation = 1.5707964
 scale = Vector2(2.0442133, 2.2414021)
 shape = SubResource("CapsuleShape2D_vjvqh")
