@@ -13,7 +13,8 @@ var enemy3 = 1.0
 func _ready() -> void:
 	if Global.upgrades["fire"] == true:
 		pass
-	spawnenemy()
+	if not Global.upgrades["boss"]:
+		spawnenemy()
 
 func start_random_timer() -> void:
 	if Global.upgrades["more_enemys"]:

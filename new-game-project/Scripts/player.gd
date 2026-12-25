@@ -18,7 +18,7 @@ func _ready() -> void:
 	gravity = 0
 	while not Input.is_action_pressed("right") and not Input.is_action_pressed("left") : await get_tree().process_frame
 	$hint.hide()
-	gravity = 2000
+	gravity = 1600
 	if Global.upgrades["heart"]:
 		extra_lifes += 1
 	if Global.upgrades["speed"]:
@@ -106,7 +106,7 @@ func _on_area_2d_area_entered(area: Area2D) -> void:
 
 func clamp_to_screen() -> void:
 	var rect := get_viewport_rect()
-	position.x = clamp(position.x, 0.0, rect.size.x - 50)
+	position.x = clamp(position.x, 30, rect.size.x -30)
 
 func _on_countdown_finished() -> void:
 	$CollisionShape2D.set_deferred("disabled", false)

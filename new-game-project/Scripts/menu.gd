@@ -206,6 +206,8 @@ func _on_coins_2_5_pressed() -> void:
 
 
 func _on_reset_pressed() -> void:
+	pass
+
+
+func _on_reload_pressed() -> void:
 	get_tree().reload_current_scene()
-		
-		

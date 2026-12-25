@@ -26,12 +26,12 @@ script = ExtResource("1_8gbba")
 [node name="Arena" type="Area2D" parent="." unique_id=1206649559]
 
 [node name="ground" type="CollisionShape2D" parent="Arena" unique_id=302052746]
-position = Vector2(576, 623.49994)
+position = Vector2(575.99994, 632.49994)
 scale = Vector2(59.207085, -1.9795862)
 shape = SubResource("RectangleShape2D_23856")
 
 [node name="Player" parent="." unique_id=83968270 instance=ExtResource("1_jjgbg")]
-position = Vector2(541, 153)
+position = Vector2(550, 129)
 
 [node name="UI" parent="." unique_id=1071254360 instance=ExtResource("2_21xkr")]
 z_index = 5
@@ -48,6 +48,7 @@ follow_viewport_enabled = true
 position = Vector2(577.5, 325)
 scale = Vector2(5, 5)
 texture = ExtResource("12_6iyac")
+metadata/_edit_lock_ = true
 
 [node name="ceiling" type="StaticBody2D" parent="." unique_id=58544476]
 
